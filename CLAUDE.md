@@ -12,18 +12,21 @@ Bereiche: Heute (Spielplan), Turnierbaum, Spieler, Statistik, News.
 ## Aufbau
 - `public/index.html` – die komplette Webseite (HTML, CSS, JS in einer Datei). Lädt `/api/data` und fragt jede Minute neu nach.
 - `src/worker.js` – Cloudflare Worker: liefert die Seite aus, `/api/data` (Basisdaten + Ergebnisse), `/api/refresh?key=…` (Abruf von Hand), Cron alle 3 Min. (nur während der Sessions).
+- `src/live.js` – Live-Links je Partie: Liste erlaubter Anbieter (SPORT1, PDC), Zusammenführen, Ersatzlink.
 - `src/parse.js` – liest Ergebnisse aus dem HTML des Wikipedia-Artikels (Tabellenzeilen mit "Spieler A … 3–1 … Spieler B").
-- `data/base.json` – Auslosung (`r1`), Sessions, News, Quellen. Wird von Hand gepflegt.
-- `data/stats.json` – 180er, Highfinishes, Neun-Darter, News; pflegt die geplante Cloud-Aufgabe nach `docs/statistik-aufgabe.md`. Der Worker liest sie über `STATS_URL` von GitHub (raw).
+- `data/base.json` – Auslosung (`r1`), Sessions, Live-Links der 1. Runde (`live`), News, Quellen. Wird von Hand gepflegt.
+- `data/stats.json` – 180er, Highfinishes, Neun-Darter, News, Live-Links (`live`); pflegt die geplante Cloud-Aufgabe nach `docs/statistik-aufgabe.md`. Der Worker liest sie über `STATS_URL` von GitHub (raw).
 - `scripts/check-stats.mjs` – prüft stats.json (`npm run check`).
 - Cloudflare KV (`WM`): `results` (automatisch), `manual` (Korrekturen von Hand, Vorrang), `updated`.
 - Vorrang beim Zusammenführen (schwach → stark): base.json < stats.json < Wikipedia < manual; Felder werden einzeln gemischt.
-- `test/parse.test.js` – Tests für den Parser.
+- `test/parse.test.js` – Tests für den Parser; `test/live.test.js` – Tests für die Live-Links.
 
 ## Datenmodell
 - Match-ID `"Runde-Position"`, Runde 1–7 (4 = Achtelfinale, 5 = VF, 6 = HF, 7 = Finale). Runde r hat 2^(7-r) Partien.
 - Partie `r-k` = Sieger von `(r-1)-(2k-1)` (oben, Index 0) gegen Sieger von `(r-1)-(2k)` (unten, Index 1).
 - Ergebnis: `{"s":[Sätze oben, unten], "avg":[…], "t":[180er…], "hc":[Highfinish…]}`; nur `s` ist Pflicht. Walkover: `{"w":0|1}`.
+- Live-Link je Partie: `"live": {Match-ID: URL}` in base.json (1. Runde) und stats.json (später), Vorrang base.json < stats.json. Erlaubte Anbieter (Liste `LIVE_PROVIDERS` in `src/live.js`, gespiegelt in `LIVE_OK` in `public/index.html`), nur https, keine Suchmaschinen: SPORT1 `https://www.sport1.de/daten/darts-sport/pdc-darts-wm/live-ticker/sr:sport_event:<Nr>[/ticker]`, PDC `https://www.pdc.tv/matches/<Nr>`. Fehlt ein Link: SPORT1 „Darts heute live“. Angezeigt nur während der Session der Partie. Die Anbieter werden nur verlinkt, nie automatisch abgerufen.
+- `npm run check` prüft live: erlaubter Anbieter, gültige Match-ID, kein Link (Anbieter + Nummer) doppelt.
 
 ## Regeln
 - Einzige automatische Datenquelle ist die Wikipedia-API mit eigenem User-Agent. Keine anderen Seiten automatisch abrufen (Nutzungsbedingungen, §§ 87a ff. UrhG).

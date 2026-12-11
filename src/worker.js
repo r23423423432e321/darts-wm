@@ -4,6 +4,7 @@
 // Datei pflegt eine Claude-Aufgabe (180er, Highfinishes, Neun-Darter, News).
 import base from '../data/base.json';
 import { extractResults } from './parse.js';
+import { mergeLive, LIVE_FALLBACK } from './live.js';
 
 // Sätze zum Sieg je Runde: 1./2. Runde Bo5, 3. Runde/AF Bo7, VF Bo9, HF Bo11, F Bo13
 const TO_WIN = { 1: 3, 2: 3, 3: 4, 4: 4, 5: 5, 6: 6, 7: 7 };
@@ -113,6 +114,9 @@ export default {
       const times = [updated, stats.updated, base.updated].filter(Boolean).sort();
       return Response.json({
         ...base,
+        // Live-Link je Partie (SPORT1, PDC): base.json < stats.json; sonst SPORT1-Tagesübersicht
+        live: mergeLive(base.live, stats.live),
+        liveFallback: LIVE_FALLBACK,
         results: all,
         updated: times[times.length - 1],
         nine: uniqBy([...(base.nine || []), ...(stats.nine || [])], (x) => x),

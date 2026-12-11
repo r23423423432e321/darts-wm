@@ -200,7 +200,7 @@ footer p{margin:6px 0}
 </style>
 <footer><div class="wrap">
  <p id="upd"></p>
- <p>Inoffizielle Fanseite ohne Verbindung zur PDC. Ergebnisse kommen während der Sessions automatisch aus Wikipedia (Lizenz CC BY-SA 4.0), meist kurz nach Spielende; für den laufenden Spielstand gibt es den Live-Link. Angaben ohne Gewähr; Nationalitäten nach Presseberichten.</p>
+ <p>Inoffizielle Fanseite ohne Verbindung zur PDC. Ergebnisse kommen während der Sessions automatisch aus Wikipedia (Lizenz CC BY-SA 4.0), meist kurz nach Spielende; für den laufenden Spielstand führt der Live-Link zum Liveticker von SPORT1 oder zur Spielseite der PDC. Angaben ohne Gewähr; Nationalitäten nach Presseberichten.</p>
  <p id="src"></p>
 </div></footer>
 
@@ -249,7 +249,12 @@ function build(){
 }
 
 const isLive=m=>{const s=SM[m.id];if(!s||m.res)return false;const t=Date.now()-s.d;return t>0&&t<6*36e5};
-const liveUrl=m=>'https://www.google.com/search?q='+encodeURIComponent(`${m.p[0]?.[0]||''} ${m.p[1]?.[0]||''} Darts WM live`);
+/* Live-Link: Seite der Partie bei einem erlaubten Anbieter, sonst SPORT1-Übersicht „Darts heute live“.
+   Reiner Textvergleich der Adresse, hier wird nichts abgerufen. Liste wie in src/live.js. */
+const LIVE_OK=[['https://www.sport1.de/daten/darts-sport/pdc-darts-wm/live-ticker/','Liveticker bei SPORT1'],['https://www.pdc.tv/matches/','Live-Stand bei PDC']];
+const LIVE_FB='https://www.sport1.de/live/darts-sport';
+const liveLink=m=>{const u=D.live&&D.live[m.id];const ok=typeof u==='string'&&LIVE_OK.find(([p])=>u.startsWith(p));return ok?{u,t:ok[1]}:{u:LIVE_FB,t:'Live-Übersicht bei SPORT1'}};
+const liveUrl=m=>liveLink(m).u;
 
 function side(m,i,big){
  const p=m.p[i],cls=m.w==null?'':(m.w===i?'w':'l'),sc=m.res&&m.res.s?m.res.s[i]:'';
@@ -267,7 +272,7 @@ function meta(m){
  return o.length?`<div class="meta">${o.map(x=>`<span>${x}</span>`).join('')}</div>`:'';
 }
 function matchList(m){
- return `<div class="mt">${side(m,0,1)}${side(m,1,1)}${meta(m)}${isLive(m)?`<a class="live" href="${liveUrl(m)}" target="_blank" rel="noopener">Live-Stand öffnen</a>`:''}</div>`;
+ return `<div class="mt">${side(m,0,1)}${side(m,1,1)}${meta(m)}${isLive(m)?`<a class="live" href="${liveUrl(m)}" target="_blank" rel="noopener">${esc(liveLink(m).t)}</a>`:''}</div>`;
 }
 
 /* Header: next session */
