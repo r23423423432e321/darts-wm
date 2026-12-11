@@ -4,6 +4,7 @@
 // Datei pflegt eine Claude-Aufgabe (180er, Highfinishes, Neun-Darter, News).
 import base from '../data/base.json';
 import { extractResults } from './parse.js';
+import { mergeSessions, matchTimes } from './times.js';
 import { mergeLive, LIVE_FALLBACK } from './live.js';
 
 // Sätze zum Sieg je Runde: 1./2. Runde Bo5, 3. Runde/AF Bo7, VF Bo9, HF Bo11, F Bo13
@@ -111,14 +112,18 @@ export default {
 
     if (url.pathname === '/api/data') {
       const [{ all, stats }, updated] = await Promise.all([loadAll(env), env.WM.get('updated')]);
-      const times = [updated, stats.updated, base.updated].filter(Boolean).sort();
+      const stamps = [updated, stats.updated, base.updated].filter(Boolean).sort();
+      // Spielfolge und Uhrzeiten: base.json < stats.json; fehlende Zeiten werden geschätzt
+      const sessions = mergeSessions(base.sessions, stats);
       return Response.json({
         ...base,
+        sessions,
+        times: matchTimes(sessions),
         // Live-Link je Partie (SPORT1, PDC): base.json < stats.json; sonst SPORT1-Tagesübersicht
         live: mergeLive(base.live, stats.live),
         liveFallback: LIVE_FALLBACK,
         results: all,
-        updated: times[times.length - 1],
+        updated: stamps[stamps.length - 1],
         nine: uniqBy([...(base.nine || []), ...(stats.nine || [])], (x) => x),
         news: uniqBy([...(stats.news || []), ...(base.news || [])], (x) => x.u)
           .sort((a, b) => b.d.localeCompare(a.d)).slice(0, 40),

@@ -1,5 +1,6 @@
 // Prüft data/stats.json, bevor die Claude-Aufgabe sie hochlädt: npm run check
 import { readFileSync } from 'node:fs';
+import { mergeSessions, roundOf } from '../src/times.js';
 import { liveKey, isLiveUrl, LIVE_PROVIDERS } from '../src/live.js';
 
 const base = JSON.parse(readFileSync(new URL('../data/base.json', import.meta.url)));
@@ -51,6 +52,49 @@ for (const [id, u] of Object.entries(liveAll)) {
   else seenLive.set(k, id);
 }
 
+// Spielfolge (order) und Uhrzeiten (times, base.json: at)
+const isoUtc = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d{3})?)?Z$/.test(v) && !Number.isNaN(Date.parse(v));
+const byStart = new Map(base.sessions.map((s) => [s.t, s]));
+
+for (const [t, ids] of Object.entries(stats.order || {})) {
+  const s = byStart.get(t);
+  if (!s) { errors.push(`order: keine Session beginnt um ${t}`); continue; }
+  if (!Array.isArray(ids)) { errors.push(`order[${t}]: muss eine Liste sein`); continue; }
+  // Gemischte Sessions (mit lbl, z. B. „3. Runde und Achtelfinale“) dürfen auch die nächste Runde enthalten
+  const okRounds = s.lbl ? [s.r, s.r + 1] : [s.r];
+  for (const id of ids) {
+    if (!validId(id)) errors.push(`order[${t}]: ${id} ist keine gültige Match-ID`);
+    else if (!okRounds.includes(roundOf(id))) errors.push(`order[${t}]: ${id} passt nicht zur Runde der Session`);
+  }
+  const n = s.n ?? s.m.length;
+  if (ids.length !== n) errors.push(`order[${t}]: ${ids.length} Partien, erwartet ${n}`);
+}
+
+const sessions = mergeSessions(base.sessions, stats);
+const where = new Map();
+for (const s of sessions) {
+  for (const id of s.m) {
+    if (where.has(id)) errors.push(`${id} steht in zwei Sessions (${where.get(id).t} und ${s.t})`);
+    else where.set(id, s);
+  }
+}
+const checkTime = (src, id, v) => {
+  if (!validId(id)) return errors.push(`${src}: ${id} ist keine gültige Match-ID`);
+  if (!isoUtc(v)) return errors.push(`${src}.${id}: "${v}" ist keine UTC-Zeit wie 2026-12-11T19:15:00Z`);
+  const s = where.get(id);
+  if (!s) return errors.push(`${src}.${id}: Partie steht in keiner Session (erst Spielfolge eintragen)`);
+  const d = Date.parse(v) - Date.parse(s.t);
+  if (d < 0 || d > 7 * 3600e3) errors.push(`${src}.${id}: ${v} liegt nicht in der Session ab ${s.t} (bis 7 Std. danach)`);
+};
+for (const [id, v] of Object.entries(stats.times || {})) checkTime('times', id, v);
+for (const s of base.sessions) {
+  for (const [id, v] of Object.entries(s.at || {})) {
+    if (!(s.m || []).includes(id)) errors.push(`base.json at.${id}: Partie gehört nicht zur Session ${s.t}`);
+    else checkTime('base.json at', id, v);
+  }
+}
+
 if (errors.length) { console.error('Fehler in stats.json:\n- ' + errors.join('\n- ')); process.exit(1); }
 console.log(`stats.json ok: ${Object.keys(stats.results || {}).length} Partien, ${(stats.news || []).length} News, `
-  + `${Object.keys(liveAll).length} Live-Links`);
+  + `${Object.keys(liveAll).length} Live-Links, `
+  + `${Object.keys(stats.order || {}).length} Spielfolgen, ${Object.keys(stats.times || {}).length} Uhrzeiten`);

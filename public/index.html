@@ -83,6 +83,8 @@ h3{font-size:22px;margin:22px 0 10px}
 .star.on{color:#e2a400}
 .tbd{color:var(--mute);font-style:italic}
 .empty{padding:16px;color:var(--mute)}
+.tm{font-size:14px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.hint{font-size:14px;color:var(--mute);margin:10px 0 0}
 .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .box table{width:100%;border-collapse:collapse;font-size:15px}
@@ -95,6 +97,7 @@ h3{font-size:22px;margin:22px 0 10px}
  <h2>Spielplan</h2>
  <div class="chips" id="days" role="toolbar" aria-label="Spieltag wählen"></div>
  <div id="day"></div>
+ <p class="hint">„ca.“ = geschätzte Anfangszeit aus Sessionbeginn und üblicher Spieldauer. Der tatsächliche Beginn hängt davon ab, wie lange die Partien davor dauern.</p>
  <h3>Turnier-Infos</h3>
  <div class="info">
   <div class="box"><b>Format</b><table>
@@ -200,7 +203,7 @@ footer p{margin:6px 0}
 </style>
 <footer><div class="wrap">
  <p id="upd"></p>
- <p>Inoffizielle Fanseite ohne Verbindung zur PDC. Ergebnisse kommen während der Sessions automatisch aus Wikipedia (Lizenz CC BY-SA 4.0), meist kurz nach Spielende; für den laufenden Spielstand führt der Live-Link zum Liveticker von SPORT1 oder zur Spielseite der PDC. Angaben ohne Gewähr; Nationalitäten nach Presseberichten.</p>
+ <p>Inoffizielle Fanseite ohne Verbindung zur PDC. Ergebnisse kommen während der Sessions automatisch aus Wikipedia (Lizenz CC BY-SA 4.0), meist kurz nach Spielende; für den laufenden Spielstand führt der Live-Link zum Liveticker von SPORT1 oder zur Spielseite der PDC. Angaben ohne Gewähr; Nationalitäten nach Presseberichten. Uhrzeiten mit „ca.“ sind geschätzt (Sessionbeginn plus übliche Spieldauer der Partien davor).</p>
  <p id="src"></p>
 </div></footer>
 
@@ -248,6 +251,9 @@ function build(){
  for(const m of Object.values(M))for(const p of m.p)if(p&&PL.has(p[0]))PL.get(p[0]).ms.push(m);
 }
 
+/* Uhrzeit je Partie: angegeben „20:15 Uhr“, geschätzt „ca. 21:15 Uhr“ (aus /api/data → times) */
+const MT=m=>{const x=D.times&&D.times[m.id];return x?{d:new Date(x.t),ca:!!x.ca}:null};
+const fM=(m,uhr=1)=>{const x=MT(m);return x?`${x.ca?'ca. ':''}${fT(x.d)}${uhr?' Uhr':''}`:''};
 const isLive=m=>{const s=SM[m.id];if(!s||m.res)return false;const t=Date.now()-s.d;return t>0&&t<6*36e5};
 /* Live-Link: Seite der Partie bei einem erlaubten Anbieter, sonst SPORT1-Übersicht „Darts heute live“.
    Reiner Textvergleich der Adresse, hier wird nichts abgerufen. Liste wie in src/live.js. */
@@ -272,7 +278,8 @@ function meta(m){
  return o.length?`<div class="meta">${o.map(x=>`<span>${x}</span>`).join('')}</div>`:'';
 }
 function matchList(m){
- return `<div class="mt">${side(m,0,1)}${side(m,1,1)}${meta(m)}${isLive(m)?`<a class="live" href="${liveUrl(m)}" target="_blank" rel="noopener">${esc(liveLink(m).t)}</a>`:''}</div>`;
+ const tm=fM(m);
+ return `<div class="mt">${tm?`<div class="tm">${tm}</div>`:''}${side(m,0,1)}${side(m,1,1)}${meta(m)}${isLive(m)?`<a class="live" href="${liveUrl(m)}" target="_blank" rel="noopener">${esc(liveLink(m).t)}</a>`:''}</div>`;
 }
 
 /* Header: next session */
@@ -325,7 +332,8 @@ function renderBracket(){
  const h0=selQ<5?16:4;
  document.getElementById('bracket').innerHTML=cols.map(([r,ks])=>`<div class="col"><h4>${RN[r]}</h4><div class="colb" style="min-height:${h0*66}px">${ks.map(k=>{
   const m=M[r+'-'+k],s=SM[m.id],fav=m.p.some(p=>p&&favs.has(p[0]));
-  const when=m.res?'':(s?`${fD(s.d)}, ${fT(s.d)}`:'');
+  const x=MT(m);
+  const when=m.res?'':(x?`${fD(x.d)}, ${fM(m,0)}`:(s?`${fD(s.d)}, ${fT(s.d)}`:''));
   return `<div class="bm${fav?' fav':''}">${side(m,0)}${side(m,1)}${when?`<small>${when}</small>`:''}${isLive(m)?`<a class="live" href="${liveUrl(m)}" target="_blank" rel="noopener">Live</a>`:''}</div>`}).join('')}</div></div>`).join('');
 }
 
@@ -334,7 +342,7 @@ function pinfo(e){
  const ms=e.ms,last=ms[ms.length-1],me=e.p[0];
  const i=last.p.findIndex(p=>p&&p[0]===me),opp=last.p[1-i];
  let st,out=false;
- if(last.w==null){const s=SM[last.id];st=`<em>${RN[last.r]}</em> gegen ${opp?esc(opp[0]):'offen'}${s?` · ${fD(s.d)}, ${fT(s.d)} Uhr`:''}`}
+ if(last.w==null){const s=SM[last.id],x=MT(last);st=`<em>${RN[last.r]}</em> gegen ${opp?esc(opp[0]):'offen'}${x?` · ${fD(x.d)}, ${fM(last)}`:(s?` · ${fD(s.d)}, ${fT(s.d)} Uhr`:'')}`}
  else if(last.w===i){st='<em>Weltmeister</em>'}
  else{out=true;st=`<em>Aus in ${RN[last.r]}</em> · ${last.res.s?last.res.s[i]+':'+last.res.s[1-i]:''} gegen ${esc(opp?.[0]||'')}`}
  const av=ms.filter(m=>m.res&&m.res.avg).map(m=>m.res.avg[m.p.findIndex(p=>p&&p[0]===me)]);

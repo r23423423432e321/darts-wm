@@ -2,7 +2,7 @@
 
 Du pflegst `data/stats.json` für die Fan-Webseite zur PDC Darts-WM 2026/27.
 Ergebnisse und Averages kommen automatisch aus Wikipedia; deine Aufgabe sind vor allem
-**180er, Highfinishes, Neun-Darter, News und Live-Links**. Andere Dateien änderst du nicht.
+**180er, Highfinishes, Neun-Darter, News sowie Spielfolge, Uhrzeiten und Live-Links**. Andere Dateien änderst du nicht.
 
 1. Wenn heute nach dem 04.01.2027 ist: nichts tun und melden, dass die Aufgabe gelöscht werden kann.
 2. Lies `data/base.json` (Auslosung `r1`, Sessions) und `data/stats.json` (bisheriger Stand).
@@ -19,7 +19,18 @@ Ergebnisse und Averages kommen automatisch aus Wikipedia; deine Aufgabe sind vor
 6. `nine`: Texte wie `"Max Hopp gegen Greg Ritchie, 1. Runde (11.12.)"`.
    `news`: `{"d":"JJJJ-MM-TT","t":"deutscher Titel in eigenen Worten","s":"Quelle","u":"https://…"}`,
    pro Lauf höchstens 4 neue, nur echte URLs aus den Suchergebnissen, keine Duplikate, max. 40 behalten.
-7. **Live-Links** (`live`): Für jede Partie, deren Paarung feststeht und die noch keinen Link hat (weder in
+7. **Spielfolge** (`order`): Für Sessions, die in `base.json` noch `"m": []` haben, recherchiere die
+   veröffentlichte Reihenfolge (Order of Play, z. B. pdc.tv, Sky Sports, Sporting Life), sobald die Paarungen
+   feststehen. Eintrag: `"order": {"<Sessionbeginn genau wie in base.json, z. B. 2026-12-20T12:30:00Z>": ["2-5", "2-21", …]}`
+   in Spielreihenfolge, genau `n` Partien, Match-IDs gemäß Baum (Punkt 4). Nur eintragen, wenn die
+   Reihenfolge vollständig belegt ist.
+8. **Uhrzeiten** (`times`): Nur wenn eine Quelle für eine Partie ausdrücklich eine eigene Anfangszeit nennt:
+   `"times": {"<Match-ID>": "<UTC, z. B. 2026-12-20T14:15:00Z>"}`. Deutsche Zeit in UTC umrechnen
+   (MEZ = UTC + 1 Std.). **Keine Zeiten schätzen oder aus „ca.“-Angaben übernehmen**; die Webseite schätzt
+   fehlende Zeiten selbst und markiert sie mit „ca.“.
+   **Uhrzeiten von pdc.tv (Turnier-Hub, Spielseiten) oder SPORT1 nicht übernehmen:** Das sind nur Schätzungen
+   nach festem Raster (Sessionbeginn + 15 Min., dann stündlich), teils Platzhalter oder fehlerhaft.
+9. **Live-Links** (`live`): Für jede Partie, deren Paarung feststeht und die noch keinen Link hat (weder in
    `base.json` → `live` noch in `stats.json` → `live`), suche bevorzugt den SPORT1-Liveticker über den Spielplan
    https://www.sport1.de/daten/darts-sport/pdc-darts-wm/spielplan, sonst die Spielseite der PDC
    (über https://www.pdc.tv/tournament-hub/10873). Erlaubte Formen (nur https, siehe `src/live.js`):
@@ -28,8 +39,8 @@ Ergebnisse und Averages kommen automatisch aus Wikipedia; deine Aufgabe sind vor
 
    Eintrag: `"live": {"2-5": "<Adresse>"}`. Nur eintragen, wenn beide Spielernamen auf der Seite zur Paarung
    passen. Andere Seiten und Suchmaschinen-Links sind nicht erlaubt.
-8. Setze `updated` auf die aktuelle Zeit (UTC, ISO-Format).
-9. Führe `npm run check` aus und behebe alle gemeldeten Fehler.
-10. Committe nur `data/stats.json` mit der Nachricht `Statistik-Update <Datum>` und **pushe direkt auf `main`**
+10. Setze `updated` auf die aktuelle Zeit (UTC, ISO-Format).
+11. Führe `npm run check` aus und behebe alle gemeldeten Fehler.
+12. Committe nur `data/stats.json` mit der Nachricht `Statistik-Update <Datum>` und **pushe direkt auf `main`**
    (kein eigener Branch, kein Pull Request). Gab es nichts Neues: nichts committen.
-11. Fasse am Ende auf Deutsch kurz zusammen, was neu ist und was unklar blieb.
+13. Fasse am Ende auf Deutsch kurz zusammen, was neu ist und was unklar blieb.
