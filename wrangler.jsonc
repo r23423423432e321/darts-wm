@@ -13,14 +13,14 @@
   // Speicher für die Ergebnisse. Die id trägst du nach
   // "npx wrangler kv namespace create WM" hier ein.
   "kv_namespaces": [
-    { "binding": "WM", "id": "HIER_DIE_KV_ID_EINTRAGEN" }
+    { "binding": "WM", "id": "d97706fb75694f8f82938903ed4f3e99" }
   ],
 
   "vars": {
     "WIKI_TITLE": "2027 PDC World Darts Championship",
     // Wikipedia verlangt eine Kennung mit Kontaktmöglichkeit
-    "USER_AGENT": "DartsWM-Fanseite/1.0 (https://github.com/DEIN-NAME/darts-wm)",
+    "USER_AGENT": "DartsWM-Fanseite/1.0 (https://github.com/r23423423432e321/darts-wm)",
     // Statistik-Datei, die die Claude-Aufgabe pflegt (Repository muss öffentlich sein)
-    "STATS_URL": "https://raw.githubusercontent.com/DEIN-NAME/darts-wm/main/data/stats.json"
+    "STATS_URL": "https://raw.githubusercontent.com/r23423423432e321/darts-wm/main/data/stats.json"
   }
 }
