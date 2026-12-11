@@ -1,0 +1,26 @@
+{
+  // Konfiguration für Cloudflare (Werkzeug "wrangler")
+  "name": "darts-wm",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+
+  // Die Webseite (public/index.html) wird direkt ausgeliefert
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+
+  // Zeitplan: alle 3 Minuten (der Code ruft nur während der Sessions ab)
+  "triggers": { "crons": ["*/3 * * * *"] },
+
+  // Speicher für die Ergebnisse. Die id trägst du nach
+  // "npx wrangler kv namespace create WM" hier ein.
+  "kv_namespaces": [
+    { "binding": "WM", "id": "HIER_DIE_KV_ID_EINTRAGEN" }
+  ],
+
+  "vars": {
+    "WIKI_TITLE": "2027 PDC World Darts Championship",
+    // Wikipedia verlangt eine Kennung mit Kontaktmöglichkeit
+    "USER_AGENT": "DartsWM-Fanseite/1.0 (https://github.com/DEIN-NAME/darts-wm)",
+    // Statistik-Datei, die die Claude-Aufgabe pflegt (Repository muss öffentlich sein)
+    "STATS_URL": "https://raw.githubusercontent.com/DEIN-NAME/darts-wm/main/data/stats.json"
+  }
+}
