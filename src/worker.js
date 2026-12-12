@@ -6,6 +6,7 @@ import base from '../data/base.json';
 import { extractResults } from './parse.js';
 import { mergeSessions, matchTimes } from './times.js';
 import { mergeLive, LIVE_FALLBACK } from './live.js';
+import { mergeResults } from './merge.js';
 
 // Sätze zum Sieg je Runde: 1./2. Runde Bo5, 3. Runde/AF Bo7, VF Bo9, HF Bo11, F Bo13
 const TO_WIN = { 1: 3, 2: 3, 3: 4, 4: 4, 5: 5, 6: 6, 7: 7 };
@@ -46,20 +47,15 @@ async function loadStats(env) {
 
 // Alle Quellen zusammenführen. Vorrang (von schwach nach stark):
 // base.json < stats.json (Claude-Aufgabe) < Wikipedia (automatisch) < manual (von Hand)
-// Felder werden einzeln gemischt: Wikipedia liefert s/avg, die Claude-Aufgabe t/hc.
+// Felder werden einzeln gemischt (Wikipedia liefert s/avg, die Claude-Aufgabe t/hc),
+// avg/t/hc sogar Wert für Wert, damit null nie einen bekannten Wert verdrängt (src/merge.js).
 async function loadAll(env) {
   const [auto, manual, stats] = await Promise.all([
     env.WM.get('results', 'json'),
     env.WM.get('manual', 'json'),
     loadStats(env),
   ]);
-  const layers = [base.results || {}, stats.results || {}, auto || {}, manual || {}];
-  const all = {};
-  for (const layer of layers) {
-    for (const [id, res] of Object.entries(layer)) all[id] = { ...all[id], ...res };
-  }
-  // Nur Partien mit Ergebnis behalten (Statistik ohne Ergebnis wäre verwirrend)
-  for (const id of Object.keys(all)) if (!all[id].s && all[id].w == null) delete all[id];
+  const all = mergeResults([base.results, stats.results, auto, manual]);
   return { auto: auto || {}, manual: manual || {}, all, stats };
 }
 
@@ -124,6 +120,8 @@ export default {
         liveFallback: LIVE_FALLBACK,
         results: all,
         updated: stamps[stamps.length - 1],
+        // 180er-Rangliste des Turniers (z. B. PDC „Stats Update“), von der Claude-Aufgabe gepflegt
+        top180: stats.top180 && Array.isArray(stats.top180.liste) ? stats.top180 : null,
         nine: uniqBy([...(base.nine || []), ...(stats.nine || [])], (x) => x),
         news: uniqBy([...(stats.news || []), ...(base.news || [])], (x) => x.u)
           .sort((a, b) => b.d.localeCompare(a.d)).slice(0, 40),

@@ -169,6 +169,8 @@ h3{font-size:22px;margin:22px 0 10px}
 .kpi div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:14px;padding:14px 16px}
 .kpi b{display:block;font:800 38px/1 "Barlow Condensed",sans-serif}
 .kpi span{font-size:14px;color:var(--mute)}
+.kpi small,.srcl{display:block;font-size:12px;color:var(--mute);margin-top:4px}
+.srcl a{color:inherit}
 .bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
 .bl{display:grid;gap:6px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:15px}
@@ -214,6 +216,13 @@ const RS={1:'R1',2:'R2',3:'R3',4:'AF',5:'VF',6:'HF',7:'F'};
 const N=r=>2**(7-r);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=(v,d=2)=>v==null?'–':Number(v).toFixed(d).replace('.',',');
+// Bekannter Wert? Unbekannte Einzelwerte sind null und werden weder angezeigt noch mitgezählt
+const ok=v=>typeof v==='number'&&isFinite(v);
+const fS=s=>String(s).split('-').reverse().join('.');
+const host=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.hostname.replace(/^www\./,''):''}catch{return ''}};
+// 180er-Rangliste (top180) mit Stand und Quelle, falls vorhanden
+const T180=()=>D.top180&&Array.isArray(D.top180.liste)&&D.top180.liste.length?D.top180:null;
+const srcLine=x=>{const h=host(x.quelle);return `Stand: ${esc(fS(x.stand))}${h?` · Quelle: <a href="${esc(x.quelle)}" target="_blank" rel="noopener">${esc(h)}</a>`:''}`};
 const TZ='Europe/Berlin';
 const dk=d=>new Intl.DateTimeFormat('en-CA',{timeZone:TZ}).format(d);
 const fT=d=>new Intl.DateTimeFormat('de-DE',{timeZone:TZ,hour:'2-digit',minute:'2-digit'}).format(d);
@@ -271,9 +280,10 @@ function side(m,i,big){
 function meta(m){
  const r=m.res;if(!r)return '';
  const o=[];
- if(r.avg)o.push(`Ø ${num(r.avg[0])} : ${num(r.avg[1])}`);
- if(r.t)o.push(`180er ${r.t[0]} : ${r.t[1]}`);
- if(r.hc)o.push(`High-Finish ${Math.max(...r.hc)}`);
+ if(r.avg&&r.avg.some(ok))o.push(`Ø ${num(ok(r.avg[0])?r.avg[0]:null)} : ${num(ok(r.avg[1])?r.avg[1]:null)}`);
+ if(r.t&&r.t.some(ok))o.push(`180er ${ok(r.t[0])?r.t[0]:'–'} : ${ok(r.t[1])?r.t[1]:'–'}`);
+ const hc=(r.hc||[]).filter(v=>ok(v)&&v>0);
+ if(hc.length)o.push(`High-Finish ${Math.max(...hc)}`);
  if(r.note)o.push(esc(r.note));
  return o.length?`<div class="meta">${o.map(x=>`<span>${x}</span>`).join('')}</div>`:'';
 }
@@ -345,10 +355,13 @@ function pinfo(e){
  if(last.w==null){const s=SM[last.id],x=MT(last);st=`<em>${RN[last.r]}</em> gegen ${opp?esc(opp[0]):'offen'}${x?` · ${fD(x.d)}, ${fM(last)}`:(s?` · ${fD(s.d)}, ${fT(s.d)} Uhr`:'')}`}
  else if(last.w===i){st='<em>Weltmeister</em>'}
  else{out=true;st=`<em>Aus in ${RN[last.r]}</em> · ${last.res.s?last.res.s[i]+':'+last.res.s[1-i]:''} gegen ${esc(opp?.[0]||'')}`}
- const av=ms.filter(m=>m.res&&m.res.avg).map(m=>m.res.avg[m.p.findIndex(p=>p&&p[0]===me)]);
- const t=ms.reduce((a,m)=>a+(m.res&&m.res.t?m.res.t[m.p.findIndex(p=>p&&p[0]===me)]:0),0);
- const sx=av.length?`Ø ${num(av.reduce((a,b)=>a+b,0)/av.length)} · ${t}× 180`:'';
- return {st,out,sx};
+ const mine=(m,k)=>m.res&&m.res[k]?m.res[k][m.p.findIndex(p=>p&&p[0]===me)]:null;
+ const av=ms.map(m=>mine(m,'avg')).filter(ok);
+ const ts=ms.map(m=>mine(m,'t')).filter(ok);
+ const sx=[av.length?`Ø ${num(av.reduce((a,b)=>a+b,0)/av.length)}`:'',ts.length?`${ts.reduce((a,b)=>a+b,0)}× 180`:''].filter(Boolean).join(' · ');
+ const T=T180(),pe=T&&T.liste.find(x=>x.n===me);
+ const pdc=pe?`lt. ${esc(host(T.quelle)==='pdc.tv'?'PDC':host(T.quelle)||'Rangliste')} ${pe.v}× 180 (Stand ${esc(fS(T.stand))})`:'';
+ return {st,out,sx,pdc};
 }
 function renderPlayers(){
  const f=[['alle','Alle'],['dabei','Noch dabei'],['gesetzt','Gesetzt'],['dach','DACH'],['fav','★ Favoriten']];
@@ -364,7 +377,7 @@ function renderPlayers(){
   return true});
  arr.sort((a,b)=>(a.out-b.out)||((a.e.p[2]||99)-(b.e.p[2]||99))||a.e.p[0].localeCompare(b.e.p[0]));
  document.getElementById('pcount').textContent=`${arr.length} Spieler`;
- document.getElementById('plist').innerHTML=arr.length?arr.map(x=>{const p=x.e.p;return `<div class="pc${x.out?' out':''}"><button class="star${favs.has(p[0])?' on':''}" data-f="${esc(p[0])}" aria-label="Favorit">★</button><div><div class="nm">${p[2]?`<i class="sd">${p[2]}</i>`:''}<b>${esc(p[0])}</b><span class="cc">${esc(p[1]||'')}</span></div><div class="st">${x.st}</div>${x.sx?`<div class="st">${x.sx}</div>`:''}</div></div>`}).join(''):'<div class="empty">Keine Spieler gefunden. Favoriten markierst du mit dem Stern.</div>';
+ document.getElementById('plist').innerHTML=arr.length?arr.map(x=>{const p=x.e.p;return `<div class="pc${x.out?' out':''}"><button class="star${favs.has(p[0])?' on':''}" data-f="${esc(p[0])}" aria-label="Favorit">★</button><div><div class="nm">${p[2]?`<i class="sd">${p[2]}</i>`:''}<b>${esc(p[0])}</b><span class="cc">${esc(p[1]||'')}</span></div><div class="st">${x.st}</div>${x.sx?`<div class="st">${x.sx}</div>`:''}${x.pdc?`<div class="srcl">${x.pdc}</div>`:''}</div></div>`}).join(''):'<div class="empty">Keine Spieler gefunden. Favoriten markierst du mit dem Stern.</div>';
 }
 
 /* Statistik */
@@ -375,17 +388,23 @@ function renderStats(){
  const avgs=[],hcs=[],t=new Map(),pav=new Map(),ups=[];let tt=0;
  for(const m of done){
   m.p.forEach((p,i)=>{if(!p)return;const r=m.res,o=m.p[1-i]?.[0]||'';
-   if(r.avg){avgs.push({n:p[0],v:r.avg[i],x:`gegen ${o}, ${RS[m.r]}`});if(!pav.has(p[0]))pav.set(p[0],[]);pav.get(p[0]).push(r.avg[i])}
-   if(r.t){t.set(p[0],(t.get(p[0])||0)+r.t[i]);tt+=r.t[i]}
-   if(r.hc&&r.hc[i])hcs.push({n:p[0],v:r.hc[i],x:`gegen ${o}, ${RS[m.r]}`})});
+   if(r.avg&&ok(r.avg[i])){avgs.push({n:p[0],v:r.avg[i],x:`gegen ${o}, ${RS[m.r]}`});if(!pav.has(p[0]))pav.set(p[0],[]);pav.get(p[0]).push(r.avg[i])}
+   if(r.t&&ok(r.t[i])){t.set(p[0],(t.get(p[0])||0)+r.t[i]);tt+=r.t[i]}
+   if(r.hc&&ok(r.hc[i])&&r.hc[i]>0)hcs.push({n:p[0],v:r.hc[i],x:`gegen ${o}, ${RS[m.r]}`})});
   const l=m.p[1-m.w];if(l&&l[2])ups.push({n:l[0],s:l[2],r:m.r,by:m.p[m.w][0],sc:m.res.s?m.res.s[1-m.w]+':'+m.res.s[m.w]:''});
  }
  const top=(a,k=10)=>a.sort((x,y)=>y.v-x.v).slice(0,k);
  const bars=(a,dec,g)=>{if(!a.length)return '<div class="st">Noch keine Daten.</div>';const mx=a[0].v;return a.map(x=>`<div class="bar${g?' g':''}"><span><b>${esc(x.n)}</b> <small>${esc(x.x||'')}</small></span><b>${dec?num(x.v):x.v}</b><i style="--w:${(x.v/mx*100).toFixed(1)}%"></i></div>`).join('')};
- const ta=top(avgs),th=top(hcs),t1=top([...t].map(([n,v])=>({n,v})).filter(x=>x.v>0));
+ const ta=top(avgs),th=top(hcs);
+ // Meiste 180er: Rangliste des Turniers (top180), sonst aus den Einzelpartien berechnet
+ const T=T180();
+ const t1=T?top(T.liste.map(x=>({n:x.n,v:x.v}))):top([...t].map(([n,v])=>({n,v})).filter(x=>x.v>0));
+ const tSrc=T?`<div class="srcl">${srcLine(T)}</div>`:'';
+ // Kachel „180er insgesamt“: Gesamtzahl aus top180, falls angegeben (mit Stand), sonst Summe der Einzelpartien
+ const tKpi=T&&ok(T.gesamt)?`<b>${T.gesamt}</b><span>180er insgesamt</span><small>Stand ${esc(fS(T.stand))}</small>`:`<b>${tt}</b><span>180er insgesamt</span>`;
  const pa=top([...pav].map(([n,a])=>({n,v:a.reduce((x,y)=>x+y,0)/a.length,x:`${a.length} Spiel${a.length>1?'e':''}`})));
- let h=`<div class="kpi"><div><b>${done.length}</b><span>von 127 Partien gespielt</span></div><div><b>${tt}</b><span>180er insgesamt</span></div><div><b>${ta[0]?num(ta[0].v):'–'}</b><span>bester Match-Average</span></div><div><b>${th[0]?th[0].v:'–'}</b><span>höchstes Finish</span></div><div><b>${ups.length}</b><span>Gesetzte ausgeschieden</span></div></div>`;
- h+=`<div class="bars"><div><h3>Beste Match-Averages</h3><div class="bl">${bars(ta,1)}</div></div><div><h3>Meiste 180er</h3><div class="bl">${bars(t1,0,1)}</div></div><div><h3>Bester Turnier-Average</h3><div class="bl">${bars(pa,1,1)}</div></div><div><h3>Höchste Finishes</h3><div class="bl">${bars(th,0)}</div></div></div>`;
+ let h=`<div class="kpi"><div><b>${done.length}</b><span>von 127 Partien gespielt</span></div><div>${tKpi}</div><div><b>${ta[0]?num(ta[0].v):'–'}</b><span>bester Match-Average</span></div><div><b>${th[0]?th[0].v:'–'}</b><span>höchstes Finish</span></div><div><b>${ups.length}</b><span>Gesetzte ausgeschieden</span></div></div>`;
+ h+=`<div class="bars"><div><h3>Beste Match-Averages</h3><div class="bl">${bars(ta,1)}</div></div><div><h3>Meiste 180er</h3><div class="bl">${bars(t1,0,1)}</div>${tSrc}</div><div><h3>Bester Turnier-Average</h3><div class="bl">${bars(pa,1,1)}</div></div><div><h3>Höchste Finishes</h3><div class="bl">${bars(th,0)}</div></div></div>`;
  if(D.nine&&D.nine.length)h+=`<h3>Neun-Darter</h3><div class="box">${D.nine.map(x=>esc(x)).join('<br>')}</div>`;
  h+=`<h3>Gesetzte Spieler ausgeschieden</h3><div class="box">${ups.length?ups.sort((a,b)=>a.s-b.s).map(u=>`<div><i class="sd">${u.s}</i> <b>${esc(u.n)}</b> – ${u.sc} gegen ${esc(u.by)} (${RN[u.r]})</div>`).join(''):'Bisher keiner.'}</div>`;
  el.innerHTML=h;
