@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:52:50Z",
+  "updated": "2026-12-13T17:42:42Z",
   "results": {
     "1-1": {
       "s": [
@@ -44,12 +44,83 @@
         94.98,
         86.31
       ]
+    },
+    "1-4": {
+      "s": [
+        3,
+        0
+      ],
+      "hc": [
+        170,
+        null
+      ]
+    },
+    "1-2": {
+      "s": [
+        2,
+        3
+      ],
+      "t": [
+        6,
+        6
+      ],
+      "hc": [
+        null,
+        113
+      ]
+    },
+    "1-43": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        7,
+        null
+      ]
+    },
+    "1-9": {
+      "s": [
+        0,
+        3
+      ],
+      "t": [
+        0,
+        6
+      ]
+    },
+    "1-8": {
+      "s": [
+        3,
+        1
+      ],
+      "t": [
+        5,
+        null
+      ],
+      "hc": [
+        167,
+        null
+      ]
     }
   },
   "order": {},
   "times": {},
   "live": {},
   "nine": [],
-  "news": [],
+  "news": [
+    {
+      "d": "2026-12-13",
+      "t": "Sensation in Runde 1: Cor Dekker wirft Chris Dobey raus",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-chris-dobey-and-andrew-gilding-headline-sunday-afternoon-as-first-round-continues"
+    },
+    {
+      "d": "2026-12-12",
+      "t": "Beau Greaves schreibt WM-Geschichte mit 3:0 gegen James Wade; Littler trifft in Runde 2 auf Adam Sevada",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/world-darts-championship-beau-greaves-makes-history-with-james-wade-whitewash-as-luke-littler-discovers-second-round-opponent"
+    }
+  ],
   "top180": null
 }
