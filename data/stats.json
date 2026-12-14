@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:55:00Z",
+  "updated": "2026-12-14T17:55:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -23,6 +23,10 @@
       "avg": [
         96.96,
         91.54
+      ],
+      "hc": [
+        144,
+        null
       ]
     },
     "1-62": {
@@ -128,6 +132,16 @@
         170,
         null
       ]
+    },
+    "1-33": {
+      "s": [
+        3,
+        0
+      ],
+      "hc": [
+        136,
+        null
+      ]
     }
   },
   "order": {},
@@ -152,6 +166,18 @@
       "t": "Beau Greaves schreibt WM-Geschichte mit 3:0 gegen James Wade; Littler trifft in Runde 2 auf Adam Sevada",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/world-darts-championship-beau-greaves-makes-history-with-james-wade-whitewash-as-luke-littler-discovers-second-round-opponent"
+    },
+    {
+      "d": "2026-12-11",
+      "t": "Max Hopp dreht Partie gegen Greg Ritchie: 3:2 trotz acht Ritchie-180ern",
+      "s": "Sporting Life",
+      "u": "https://www.sportinglife.com/darts/news/darts-results-luke-littler-cruises-to-victory-on-opening-night-at-the-pdc-world-darts-championship/235995"
+    },
+    {
+      "d": "2026-12-13",
+      "t": "Anderson und van Veen starten mit 3:0-Siegen in die WM",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-gary-anderson-and-gian-van-veen-make-returns-to-ally-pally-on-sunday-night"
     }
   ],
   "top180": null
