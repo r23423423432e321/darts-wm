@@ -86,11 +86,20 @@ Arbeite die Teile in dieser Reihenfolge ab. Andere Dateien als `data/stats.json`
       Partien öffnen.
    d) Fehlen danach noch Werte: weitere Quellen öffnen (Sky Sports, Sporting Life, Flashscore,
       dartsnews.com, Sport1).
+   e) **Highfinishes aus Wikipedia vollständig abgleichen:** Im Wikipedia-Artikel die Highfinish-Angabe
+      (Infobox `high_checkout`, kann mehrere Spieler nennen) und alle Erwähnungen von Checkouts im Text
+      durchgehen, **nicht nur den ersten Eintrag**. Für jeden genannten Spieler prüfen, ob der Wert in
+      `stats.json` bei seiner Partie steht; fehlt er, eintragen (Quelle: Wikipedia).
+   - **pdc.tv kommt leer an:** pdc.tv lädt seine Inhalte per JavaScript nach; beim Abruf kommt meist nur der
+     Seitentitel an. Dann zählt pdc.tv als „ohne Daten“, und du nutzt die anderen Quellen.
    - **180er pro Partie:** jeden Wert nur eintragen, wenn er eindeutig diesem Spieler zugeordnet ist (nicht die
      Summe der Partie und keine Zahl, bei der unklar ist, zu wem sie gehört). Ein nicht belegter Wert wird
      `null`, z. B. `"t":[6,null]`. Sind beide unbekannt, `t` ganz weglassen.
-3. **180er-Rangliste** (`top180`): aus dem neuesten PDC „Stats Update“ (E2a), sonst aus einer anderen
-   geöffneten Quelle, die eine Turnier-Rangliste veröffentlicht:
+3. **180er-Rangliste** (`top180`): aus dem neuesten PDC „Stats Update“ (E2a). Kommt pdc.tv leer an, öffne
+   Berichte anderer Seiten, die das PDC „Stats Update“ wiedergeben (z. B. dartsnews.com, skysports.com;
+   suchen z. B. nach „World Championship stats 180s 2026/27“). Dann ist `quelle` die Adresse dieses Berichts,
+   und in der Zusammenfassung erwähnst du, dass die Zahlen ursprünglich von der PDC stammen. Sonst eine
+   andere geöffnete Quelle, die eine Turnier-Rangliste veröffentlicht. Format:
    `"top180": {"stand":"JJJJ-MM-TT","quelle":"https://…","gesamt":Anzahl,"liste":[{"n":"Spielername","v":Anzahl}, …]}`
    - `stand` = Datum, auf das sich die Rangliste bezieht (letzter eingerechneter Spieltag).
    - `quelle` = Adresse der geöffneten Seite (https).
