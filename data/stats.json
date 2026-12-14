@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:55:00Z",
+  "updated": "2026-12-14T23:50:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -142,6 +142,58 @@
         136,
         null
       ]
+    },
+    "1-15": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        6,
+        null
+      ],
+      "hc": [
+        122,
+        null
+      ]
+    },
+    "1-28": {
+      "s": [
+        0,
+        3
+      ],
+      "hc": [
+        70,
+        112
+      ]
+    },
+    "1-40": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        7,
+        2
+      ],
+      "hc": [
+        167,
+        36
+      ]
+    },
+    "1-41": {
+      "s": [
+        3,
+        1
+      ],
+      "t": [
+        5,
+        null
+      ],
+      "hc": [
+        122,
+        null
+      ]
     }
   },
   "order": {},
@@ -178,6 +230,12 @@
       "t": "Anderson und van Veen starten mit 3:0-Siegen in die WM",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-gary-anderson-and-gian-van-veen-make-returns-to-ally-pally-on-sunday-night"
+    },
+    {
+      "d": "2026-12-14",
+      "t": "Michael Smith wirft 106er Average gegen Klinge und trifft in Runde 2 auf Gary Anderson; Rob Cross und Muramatsu ebenfalls weiter",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/world-darts-championship-michael-smith-fires-in-106-average-to-set-up-gary-anderson-blockbuster-as-rob-cross-also-impresses"
     }
   ],
   "top180": null
