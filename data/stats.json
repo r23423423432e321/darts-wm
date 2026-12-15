@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:45:28Z",
+  "updated": "2026-12-15T23:42:50Z",
   "results": {
     "1-1": {
       "s": [
@@ -238,6 +238,16 @@
         5,
         0
       ]
+    },
+    "1-25": {
+      "s": [
+        2,
+        3
+      ],
+      "hc": [
+        170,
+        null
+      ]
     }
   },
   "order": {},
@@ -292,6 +302,12 @@
       "t": "Hood, Gurney und Soutar ziehen in Runde 2 ein; Gurney wirft drei 180er bei 88er Average",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-justin-hood-returns-to-ally-pally-as-touted-tom-sykes-also-in-action"
+    },
+    {
+      "d": "2026-12-15",
+      "t": "Sensation in Runde 1: Joe Hunt wirft Setzlistenfünften Jonny Clayton mit 3:2 raus",
+      "s": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
     }
   ],
   "top180": null
