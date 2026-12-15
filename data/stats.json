@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:50:00Z",
+  "updated": "2026-12-15T17:45:28Z",
   "results": {
     "1-1": {
       "s": [
@@ -141,6 +141,10 @@
       "hc": [
         136,
         null
+      ],
+      "t": [
+        0,
+        null
       ]
     },
     "1-15": {
@@ -194,6 +198,46 @@
         122,
         null
       ]
+    },
+    "1-35": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        3,
+        null
+      ]
+    },
+    "1-39": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        5,
+        0
+      ]
+    },
+    "1-6": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        5,
+        null
+      ]
+    },
+    "1-27": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        5,
+        0
+      ]
     }
   },
   "order": {},
@@ -236,6 +280,18 @@
       "t": "Michael Smith wirft 106er Average gegen Klinge und trifft in Runde 2 auf Gary Anderson; Rob Cross und Muramatsu ebenfalls weiter",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/world-darts-championship-michael-smith-fires-in-106-average-to-set-up-gary-anderson-blockbuster-as-rob-cross-also-impresses"
+    },
+    {
+      "d": "2026-12-15",
+      "t": "Ryan Searle gewinnt Krimi gegen Tom Sykes: 3:2 nach Sudden Death im entscheidenden Satz",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13624160/world-darts-championship-ryan-searle-beats-tom-sykes-in-first-round-classic-as-justin-hood-vows-to-hit-nine-darter"
+    },
+    {
+      "d": "2026-12-15",
+      "t": "Hood, Gurney und Soutar ziehen in Runde 2 ein; Gurney wirft drei 180er bei 88er Average",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-justin-hood-returns-to-ally-pally-as-touted-tom-sykes-also-in-action"
     }
   ],
   "top180": null
