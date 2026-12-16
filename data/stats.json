@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:43:29Z",
+  "updated": "2026-12-16T23:42:46Z",
   "results": {
     "1-1": {
       "s": [
@@ -307,6 +307,10 @@
       "hc": [
         100,
         86
+      ],
+      "t": [
+        4,
+        null
       ]
     },
     "1-42": {
@@ -325,6 +329,30 @@
       "hc": [
         156,
         null
+      ]
+    },
+    "1-17": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        1,
+        4
+      ],
+      "hc": [
+        121,
+        96
+      ]
+    },
+    "1-51": {
+      "s": [
+        3,
+        2
+      ],
+      "t": [
+        1,
+        1
       ]
     }
   },
@@ -404,6 +432,12 @@
       "t": "Teenager Archie Self (17) schlägt Cristo Reyes 3:1 und trifft in Runde 2 auf Joe Hunt",
       "s": "Sky Sports",
       "u": "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut"
+    },
+    {
+      "d": "2026-12-16",
+      "t": "Humphries schlägt Bates 3:0, van Barneveld besiegt Hayter 3:1 und Springer gewinnt gegen Bissell im Entscheidungssatz",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-enters-the-fray-as-raymond-van-barneveld-embarks-on-latest-ally-pally-campaign"
     }
   ],
   "top180": null
