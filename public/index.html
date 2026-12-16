@@ -399,10 +399,10 @@ function renderStats(){
  // Meiste 180er: Rangliste des Turniers (top180), sonst aus den Einzelpartien berechnet
  const T=T180();
  const t1=T?top(T.liste.map(x=>({n:x.n,v:x.v}))):top([...t].map(([n,v])=>({n,v})).filter(x=>x.v>0));
- const tSrc=T?`<div class="srcl">${srcLine(T)}</div>`:'';
- // Kachel „180er insgesamt“: Gesamtzahl aus top180, falls angegeben (mit Stand), sonst Summe der Einzelpartien;
+ const tSrc=T?`<div class="srcl">${srcLine(T)}</div>`:t1.length?'<div class="srcl">nur bekannte Werte, unvollständig</div>':'';
+ // Kachel „180er insgesamt“: Gesamtzahl aus top180, falls angegeben (mit Stand), sonst „mind.“ Summe der bekannten Werte;
  // ist noch kein einziger 180er-Wert bekannt, steht „–“ (unbekannt ist nicht 0)
- const tKpi=T&&ok(T.gesamt)?`<b>${T.gesamt}</b><span>180er insgesamt</span><small>Stand ${esc(fS(T.stand))}</small>`:`<b>${t.size?tt:'–'}</b><span>180er insgesamt</span>`;
+ const tKpi=T&&ok(T.gesamt)?`<b>${T.gesamt}</b><span>180er insgesamt</span><small>Stand ${esc(fS(T.stand))}</small>`:`<b>${t.size?'mind. '+tt:'–'}</b><span>180er insgesamt</span>`;
  const pa=top([...pav].map(([n,a])=>({n,v:a.reduce((x,y)=>x+y,0)/a.length,x:`${a.length} Spiel${a.length>1?'e':''}`})));
  let h=`<div class="kpi"><div><b>${done.length}</b><span>von 127 Partien gespielt</span></div><div>${tKpi}</div><div><b>${ta[0]?num(ta[0].v):'–'}</b><span>bester Match-Average</span></div><div><b>${th[0]?th[0].v:'–'}</b><span>höchstes Finish</span></div><div><b>${ups.length}</b><span>Gesetzte ausgeschieden</span></div></div>`;
  h+=`<div class="bars"><div><h3>Beste Match-Averages</h3><div class="bl">${bars(ta,1)}</div></div><div><h3>Meiste 180er</h3><div class="bl">${bars(t1,0,1)}</div>${tSrc}</div><div><h3>Bester Turnier-Average</h3><div class="bl">${bars(pa,1,1)}</div></div><div><h3>Höchste Finishes</h3><div class="bl">${bars(th,0)}</div></div></div>`;

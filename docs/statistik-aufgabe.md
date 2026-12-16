@@ -90,11 +90,6 @@ Arbeite die Teile in dieser Reihenfolge ab. Andere Dateien als `data/stats.json`
       (Infobox `high_checkout`, kann mehrere Spieler nennen) und alle Erwähnungen von Checkouts im Text
       durchgehen, **nicht nur den ersten Eintrag**. Für jeden genannten Spieler prüfen, ob der Wert in
       `stats.json` bei seiner Partie steht; fehlt er, eintragen (Quelle: Wikipedia).
-   f) **Offene Prüfung Partie 1-5 (Chris Dobey gegen Cor Dekker, 13.12.):** Auf der Seite stehen die Averages
-      93,48 : 89,06. Wikipedia nennt seit einer späteren Bearbeitung 96,58 : 91,98. Welche Variante stimmt, ist
-      unbelegt. Achte bei jeder neuen Quelle (PDC „Stats Update“, Sky Sports, Spielberichte) darauf, ob sie die
-      Averages dieser Partie nennt. Wenn ja: in der Zusammenfassung melden, welche Variante sie bestätigt (oder
-      ob sie andere Werte nennt), mit Link. **Selbst nichts eintragen oder ändern**, auch nicht in `results`.
    - **pdc.tv kommt leer an:** pdc.tv lädt seine Inhalte per JavaScript nach; beim Abruf kommt meist nur der
      Seitentitel an. Dann zählt pdc.tv als „ohne Daten“, und du nutzt die anderen Quellen.
    - **180er pro Partie:** jeden Wert nur eintragen, wenn er eindeutig diesem Spieler zugeordnet ist (nicht die
@@ -125,5 +120,4 @@ Arbeite die Teile in dieser Reihenfolge ab. Andere Dateien als `data/stats.json`
      getrennt nach Priorität 1, 2 und 3,
    - was neu ist, mit der Quelle (Adresse) zu jedem eingetragenen Wert,
    - Abweichungen und Widersprüche mit Namen, Match-ID und Quelle (Teil B) und wie du sie behandelt hast,
-   - Partie 1-5 (E2f): ob eine Quelle die Averages nennt und welche Variante sie bestätigt, mit Link,
    - was unklar blieb oder nicht erledigt wurde, und warum.
