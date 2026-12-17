@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:42:46Z",
+  "updated": "2026-12-17T17:55:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -354,6 +354,30 @@
         1,
         1
       ]
+    },
+    "1-30": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        4,
+        1
+      ],
+      "hc": [
+        144,
+        40
+      ]
+    },
+    "1-48": {
+      "s": [
+        3,
+        1
+      ],
+      "hc": [
+        null,
+        135
+      ]
     }
   },
   "order": {},
@@ -438,6 +462,12 @@
       "t": "Humphries schlägt Bates 3:0, van Barneveld besiegt Hayter 3:1 und Springer gewinnt gegen Bissell im Entscheidungssatz",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-enters-the-fray-as-raymond-van-barneveld-embarks-on-latest-ally-pally-campaign"
+    },
+    {
+      "d": "2026-12-17",
+      "t": "Bunting zieht mit 3:0 gegen Sakai in Runde 2 ein; Suljovic, Edhouse und van Duijvenbode ebenfalls weiter",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-bunting-and-van-duijvenbode-bid-to-avoid-becoming-the-latest-big-name-casualties"
     }
   ],
   "top180": null
