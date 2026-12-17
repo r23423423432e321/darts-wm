@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:55:00Z",
+  "updated": "2026-12-17T23:43:25Z",
   "results": {
     "1-1": {
       "s": [
@@ -378,6 +378,42 @@
         null,
         135
       ]
+    },
+    "1-49": {
+      "s": [
+        2,
+        3
+      ],
+      "avg": [
+        90.93,
+        93.35
+      ],
+      "t": [
+        3,
+        8
+      ],
+      "hc": [
+        167,
+        160
+      ]
+    },
+    "1-24": {
+      "s": [
+        3,
+        0
+      ],
+      "avg": [
+        88.27,
+        86.1
+      ],
+      "t": [
+        0,
+        6
+      ],
+      "hc": [
+        170,
+        null
+      ]
     }
   },
   "order": {},
@@ -468,6 +504,18 @@
       "t": "Bunting zieht mit 3:0 gegen Sakai in Runde 2 ein; Suljovic, Edhouse und van Duijvenbode ebenfalls weiter",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-bunting-and-van-duijvenbode-bid-to-avoid-becoming-the-latest-big-name-casualties"
+    },
+    {
+      "d": "2026-12-17",
+      "t": "Schock in Runde 1: Raymond Smith wirft Gerwyn Price mit 3:2 raus",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13624996/world-darts-championship-gerwyn-price-stunned-by-raymond-smith-in-first-round-as-stephen-bunting-defeats-motomu-sakai"
+    },
+    {
+      "d": "2026-12-17",
+      "t": "Brooks dreht Partie gegen Krohne (3:2); Evans und Wattimena gewinnen jeweils 3:0",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/world-darts-championship-gerwyn-price-frozen-out-as-raymond-smith-sends-shockwaves-through-ally-pally-on-dramatic-thursday-night"
     }
   ],
   "top180": null
