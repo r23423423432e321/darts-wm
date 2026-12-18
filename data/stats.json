@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:42:59Z",
+  "updated": "2026-12-18T23:42:38Z",
   "results": {
     "1-1": {
       "s": [
@@ -442,6 +442,30 @@
         114,
         70
       ]
+    },
+    "1-57": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        null,
+        3
+      ],
+      "hc": [
+        160,
+        null
+      ]
+    },
+    "1-58": {
+      "s": [
+        3,
+        1
+      ],
+      "hc": [
+        null,
+        156
+      ]
     }
   },
   "order": {
@@ -569,6 +593,12 @@
       "t": "Runde 2 ab Sonntag: Littler trifft abends auf Sevada, Greaves auf Clemens",
       "s": "Sky Sports",
       "u": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+      "d": "2026-12-18",
+      "t": "Van Gerwen siegt 3:0 gegen Marques, Keane Barry wirft Fallon Sherrock 3:1 raus, Cam Crabtree schlägt Mansell 3:0",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-van-gerwen-begins-title-bid-as-sherrock-hunts-another-famous-victory"
     }
   ],
   "top180": null
