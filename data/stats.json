@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:43:25Z",
+  "updated": "2026-12-18T17:42:59Z",
   "results": {
     "1-1": {
       "s": [
@@ -414,9 +414,50 @@
         170,
         null
       ]
+    },
+    "1-34": {
+      "s": [
+        1,
+        3
+      ],
+      "t": [
+        1,
+        4
+      ],
+      "hc": [
+        120,
+        160
+      ]
+    },
+    "1-29": {
+      "s": [
+        3,
+        1
+      ],
+      "t": [
+        6,
+        1
+      ],
+      "hc": [
+        114,
+        70
+      ]
     }
   },
-  "order": {},
+  "order": {
+    "2026-12-20T12:30:00Z": [
+      "2-3",
+      "2-14",
+      "2-6",
+      "2-2"
+    ],
+    "2026-12-20T19:00:00Z": [
+      "2-4",
+      "2-5",
+      "2-1",
+      "2-12"
+    ]
+  },
   "times": {},
   "live": {},
   "nine": [],
@@ -516,6 +557,18 @@
       "t": "Brooks dreht Partie gegen Krohne (3:2); Evans und Wattimena gewinnen jeweils 3:0",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/world-darts-championship-gerwyn-price-frozen-out-as-raymond-smith-sends-shockwaves-through-ally-pally-on-dramatic-thursday-night"
+    },
+    {
+      "d": "2026-12-18",
+      "t": "Henry Coates wirft Peter Wright bei seinem Ally-Pally-Debüt mit 3:1 raus",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-peter-wright-fighting-for-his-future-as-henry-coates-eyes-major-upset"
+    },
+    {
+      "d": "2026-12-18",
+      "t": "Runde 2 ab Sonntag: Littler trifft abends auf Sevada, Greaves auf Clemens",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
     }
   ],
   "top180": null
