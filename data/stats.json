@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:42:38Z",
+  "updated": "2026-12-19T17:43:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -466,6 +466,36 @@
         null,
         156
       ]
+    },
+    "1-31": {
+      "s": [
+        3,
+        0
+      ],
+      "hc": [
+        94,
+        74
+      ]
+    },
+    "1-47": {
+      "s": [
+        2,
+        3
+      ],
+      "hc": [
+        167,
+        null
+      ]
+    },
+    "1-59": {
+      "s": [
+        3,
+        2
+      ],
+      "hc": [
+        147,
+        null
+      ]
     }
   },
   "order": {
@@ -480,6 +510,18 @@
       "2-5",
       "2-1",
       "2-12"
+    ],
+    "2026-12-21T12:30:00Z": [
+      "2-10",
+      "2-16",
+      "2-11",
+      "2-8"
+    ],
+    "2026-12-21T19:00:00Z": [
+      "2-15",
+      "2-13",
+      "2-9",
+      "2-7"
     ]
   },
   "times": {},
@@ -599,6 +641,24 @@
       "t": "Van Gerwen siegt 3:0 gegen Marques, Keane Barry wirft Fallon Sherrock 3:1 raus, Cam Crabtree schlägt Mansell 3:0",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-van-gerwen-begins-title-bid-as-sherrock-hunts-another-famous-victory"
+    },
+    {
+      "d": "2026-12-19",
+      "t": "Debütant Ryuta Arihara wirft Brendan Dolan im Sudden-Death-Leg raus und trifft in Runde 2 auf Niko Springer",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/its-not-over-yet-of-course-i-want-more-japanese-debutant-far-from-finished-after-incredible-world-championship-victory"
+    },
+    {
+      "d": "2026-12-19",
+      "t": "Noppert übersteht Fünf-Satz-Krimi gegen Brayden Hall, Chisnall schlägt Lisa Ashton 3:0, Ratajski gewinnt 3:0 gegen Jim Long",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-dave-chisnall-v-lisa-ashton-headlines-saturday-afternoon"
+    },
+    {
+      "d": "2026-12-18",
+      "t": "Ryan Joyce dreht 0:2-Rückstand gegen Leon Weber und gewinnt mit einem 147er-Finish 3:2",
+      "s": "Wikipedia",
+      "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
     }
   ],
   "top180": null
