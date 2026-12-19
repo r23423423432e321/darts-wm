@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:43:00Z",
+  "updated": "2026-12-19T23:42:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -475,6 +475,10 @@
       "hc": [
         94,
         74
+      ],
+      "t": [
+        1,
+        1
       ]
     },
     "1-47": {
@@ -495,6 +499,20 @@
       "hc": [
         147,
         null
+      ]
+    },
+    "1-37": {
+      "s": [
+        3,
+        2
+      ],
+      "t": [
+        5,
+        1
+      ],
+      "hc": [
+        132,
+        106
       ]
     }
   },
@@ -659,6 +677,12 @@
       "t": "Ryan Joyce dreht 0:2-Rückstand gegen Leon Weber und gewinnt mit einem 147er-Finish 3:2",
       "s": "Wikipedia",
       "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+      "d": "2026-12-19",
+      "t": "Woodhouse schlägt Ben Robb und beendet die 1. Runde im Alexandra Palace",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-saturday-evening-19-december-2026"
     }
   ],
   "top180": null
