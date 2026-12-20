@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:46:00Z",
+  "updated": "2026-12-20T23:55:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -571,6 +571,40 @@
       "hc": [
         161,
         null
+      ],
+      "avg": [
+        88.08,
+        88.76
+      ]
+    },
+    "2-1": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        8,
+        null
+      ]
+    },
+    "2-4": {
+      "s": [
+        3,
+        1
+      ],
+      "t": [
+        13,
+        null
+      ]
+    },
+    "2-5": {
+      "s": [
+        3,
+        2
+      ],
+      "t": [
+        6,
+        null
       ]
     }
   },
@@ -822,6 +856,24 @@
       "t": "Nathan Aspinall gewinnt 3:1 gegen Jimmy van Schie (104,56 Average); Nitin Kumar schlägt Mike De Decker 3:2",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/world-darts-championship-emotional-nathan-aspinall-honours-late-grandfather-after-career-best-display-as-nitin-kumar-hands-mike-de-decker-ally-pally-de-ja-vu"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Greaves dreht 0:2-Rückstand gegen Clemens und gewinnt 3:2 mit neun Legs in Folge (Average 97,88, sechs 180er)",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-and-beau-greaves-headline-blockbuster-second-round-session-on-sunday"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Littler schlägt Sevada 3:0 (Average 96,09, acht 180er); ein Neun-Darter gelingt ihm nicht",
+      "s": "Flashscore",
+      "u": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-good-darts-player-littler-eases-through-as-greaves-steals-show-at-ally-pally/biScjcx9/"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Kevin Doets wirft 13 180er beim 3:1 gegen Connor Scutt – Rekord für eine Partie der 2. Runde; ein Neun-Darter scheitert an Doppel 12",
+      "s": "Flashscore",
+      "u": "https://www.flashscore.co.uk/news/pdc-world-darts-championship-live-day-10-scores-highlights-updates/ELo1hKcl/"
     }
   ],
   "top180": null
