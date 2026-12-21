@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:55:00Z",
+  "updated": "2026-12-21T23:55:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -652,6 +652,26 @@
         4,
         null
       ]
+    },
+    "2-8": {
+      "s": [
+        3,
+        0
+      ],
+      "t": [
+        5,
+        null
+      ]
+    },
+    "2-15": {
+      "s": [
+        3,
+        0
+      ],
+      "hc": [
+        170,
+        null
+      ]
     }
   },
   "order": {
@@ -926,6 +946,12 @@
       "t": "Gawlas schlägt Manby 3:1 und schreibt tschechische Darts-Geschichte; Cross gewinnt 3:0 gegen Pietreczko, Ratajski 3:1 gegen Perez",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-returns-against-ricardo-pietreczko-as-charlie-manby-aims-to-continue-ally-pally-success"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Archie Self (17) schlägt Joe Hunt 3:2 im Entscheidungssatz; Callan Rydz wirft Setzlistenspieler Nathan Aspinall mit 3:1 raus",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated"
     }
   ],
   "top180": null
