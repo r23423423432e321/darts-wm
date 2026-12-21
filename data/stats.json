@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:55:00Z",
+  "updated": "2026-12-21T17:55:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -585,6 +585,10 @@
       "t": [
         8,
         null
+      ],
+      "hc": [
+        null,
+        84
       ]
     },
     "2-4": {
@@ -595,6 +599,10 @@
       "t": [
         13,
         null
+      ],
+      "hc": [
+        105,
+        null
       ]
     },
     "2-5": {
@@ -604,6 +612,44 @@
       ],
       "t": [
         6,
+        null
+      ],
+      "hc": [
+        74,
+        null
+      ]
+    },
+    "2-2": {
+      "s": [
+        0,
+        3
+      ],
+      "t": [
+        null,
+        6
+      ],
+      "hc": [
+        null,
+        104
+      ]
+    },
+    "2-12": {
+      "s": [
+        3,
+        0
+      ],
+      "hc": [
+        null,
+        120
+      ]
+    },
+    "2-16": {
+      "s": [
+        3,
+        1
+      ],
+      "t": [
+        4,
         null
       ]
     }
@@ -874,6 +920,12 @@
       "t": "Kevin Doets wirft 13 180er beim 3:1 gegen Connor Scutt – Rekord für eine Partie der 2. Runde; ein Neun-Darter scheitert an Doppel 12",
       "s": "Flashscore",
       "u": "https://www.flashscore.co.uk/news/pdc-world-darts-championship-live-day-10-scores-highlights-updates/ELo1hKcl/"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Gawlas schlägt Manby 3:1 und schreibt tschechische Darts-Geschichte; Cross gewinnt 3:0 gegen Pietreczko, Ratajski 3:1 gegen Perez",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-returns-against-ricardo-pietreczko-as-charlie-manby-aims-to-continue-ally-pally-success"
     }
   ],
   "top180": null
