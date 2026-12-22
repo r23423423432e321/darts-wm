@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:43:09Z",
+  "updated": "2026-12-22T23:43:03Z",
   "results": {
     "1-1": {
       "s": [
@@ -740,6 +740,16 @@
         null,
         167
       ]
+    },
+    "2-20": {
+      "s": [
+        3,
+        0
+      ],
+      "hc": [
+        137,
+        null
+      ]
     }
   },
   "order": {
@@ -1044,6 +1054,12 @@
       "t": "Humphries schlägt Brooks 3:0 (Average 98,58) und trifft in Runde 3 auf Ritchie Edhouse",
       "s": "Flashscore",
       "u": "https://www.flashscore.co.uk/news/humphries-eases-through-at-ally-pally-as-sensational-self-wins-again/AVH6INUh/"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Anderson schlägt Michael Smith 3:0, van Barneveld besiegt van Duijvenbode 3:1; Ross Smith und van Veen ziehen in Runde 3 ein",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/world-darts-championship-gary-anderson-and-raymond-van-barneveld-give-darts-old-guard-a-night-to-savour-as-ross-smith-and-van-veen-make-statement-ally-pally-wins"
     }
   ],
   "top180": null
