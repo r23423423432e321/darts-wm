@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:43:33Z",
+  "updated": "2026-12-23T23:44:07Z",
   "results": {
     "1-1": {
       "s": [
@@ -784,6 +784,56 @@
         10,
         1
       ]
+    },
+    "2-26": {
+      "s": [
+        3,
+        1
+      ],
+      "hc": [
+        135,
+        null
+      ]
+    },
+    "2-28": {
+      "s": [
+        2,
+        3
+      ],
+      "hc": [
+        134,
+        null
+      ]
+    },
+    "2-29": {
+      "s": [
+        3,
+        1
+      ],
+      "t": [
+        6,
+        null
+      ]
+    },
+    "2-30": {
+      "s": [
+        3,
+        0
+      ],
+      "hc": [
+        null,
+        157
+      ]
+    },
+    "2-32": {
+      "s": [
+        1,
+        3
+      ],
+      "t": [
+        null,
+        8
+      ]
     }
   },
   "order": {
@@ -1100,6 +1150,18 @@
       "t": "Mittwoch-Nachmittag: Man Lok Leung wirft Luke Woodhouse im Tiebreak raus (3:2), Soutar schlägt Raymond Smith 3:2, Springer und Joyce ziehen in Runde 3 ein",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-raymond-smith-and-nitin-kumar-return-to-ally-pally-as-niko-springer-and-luke-woodhouse-headline"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Van Gerwen schlägt Keane Barry 3:1 und trifft in Runde 3 auf Ryan Joyce; mit Nijman, Searle, Heta und Woodhouse scheiden vier weitere Gesetzte aus",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Max Hopp wirft Wessel Nijman mit 3:0 und 100er Average raus; Chisnall schlägt Heta 3:1 mit acht 180ern",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-dutch-king-michael-van-gerwen-returns-to-ally-pally-in-last-action-before-christmas"
     }
   ],
   "top180": null
