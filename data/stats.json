@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:44:07Z",
+  "updated": "2026-12-24T17:42:37Z",
   "results": {
     "1-1": {
       "s": [
@@ -884,6 +884,31 @@
       "2-27",
       "2-29",
       "2-32"
+    ],
+    "2026-12-27T12:30:00Z": [
+      "3-6",
+      "3-2",
+      "3-4"
+    ],
+    "2026-12-27T19:00:00Z": [
+      "3-8",
+      "3-3",
+      "3-1"
+    ],
+    "2026-12-28T12:30:00Z": [
+      "3-13",
+      "3-7",
+      "3-10"
+    ],
+    "2026-12-28T19:00:00Z": [
+      "3-11",
+      "3-5",
+      "3-9"
+    ],
+    "2026-12-29T12:30:00Z": [
+      "3-14",
+      "3-16",
+      "3-12"
     ]
   },
   "times": {},
@@ -923,18 +948,6 @@
   },
   "nine": [],
   "news": [
-    {
-      "d": "2026-12-11",
-      "t": "Littler startet souverän: 3:0 gegen Kist mit 102,10 Average und sechs 180ern",
-      "s": "Flashscore",
-      "u": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-littler-makes-light-work-of-kist-as-world-darts-championship-kicks-off/8dUEbSeE/"
-    },
-    {
-      "d": "2026-12-13",
-      "t": "Sensation in Runde 1: Cor Dekker wirft Chris Dobey raus",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-chris-dobey-and-andrew-gilding-headline-sunday-afternoon-as-first-round-continues"
-    },
     {
       "d": "2026-12-12",
       "t": "Beau Greaves schreibt WM-Geschichte mit 3:0 gegen James Wade; Littler trifft in Runde 2 auf Adam Sevada",
@@ -1162,6 +1175,18 @@
       "t": "Max Hopp wirft Wessel Nijman mit 3:0 und 100er Average raus; Chisnall schlägt Heta 3:1 mit acht 180ern",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-dutch-king-michael-van-gerwen-returns-to-ally-pally-in-last-action-before-christmas"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Van Gerwen: Verstopfter Tränenkanal plagt ihn seit Turnierbeginn – Behandlung wohl erst nach der WM",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/three-days-ago-you-didnt-want-to-see-it-michael-van-gerwen-opens-up-on-troublesome-eye-problem"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Cam Crabtree sichert sich nach 3:1 gegen Searle mindestens 35.000 £ – und verpasst dadurch die Development Tour",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/cam-crabtree-gets-exactly-what-he-wanted-after-world-championship-upset-with-immediate-exclusion-from-development-tour"
     }
   ],
   "top180": null
