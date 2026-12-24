@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:42:37Z",
+  "updated": "2026-12-24T23:42:09Z",
   "results": {
     "1-1": {
       "s": [
@@ -949,12 +949,6 @@
   "nine": [],
   "news": [
     {
-      "d": "2026-12-12",
-      "t": "Beau Greaves schreibt WM-Geschichte mit 3:0 gegen James Wade; Littler trifft in Runde 2 auf Adam Sevada",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/world-darts-championship-beau-greaves-makes-history-with-james-wade-whitewash-as-luke-littler-discovers-second-round-opponent"
-    },
-    {
       "d": "2026-12-11",
       "t": "Max Hopp dreht Partie gegen Greg Ritchie: 3:2 trotz acht Ritchie-180ern",
       "s": "Sporting Life",
@@ -1187,6 +1181,12 @@
       "t": "Cam Crabtree sichert sich nach 3:1 gegen Searle mindestens 35.000 £ – und verpasst dadurch die Development Tour",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/cam-crabtree-gets-exactly-what-he-wanted-after-world-championship-upset-with-immediate-exclusion-from-development-tour"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Order-of-Merit-Update nach zwei WM-Runden: Van Gerwen fällt um 12 Plätze auf Rang 18, Schindler, Nijman und Anderson klettern",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/pdc-order-of-merit-update-michael-van-gerwen-plunges-12-spots-nathan-aspinall-hangs-on-in-top-10-as-gary-anderson-gains"
     }
   ],
   "top180": null
