@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:42:09Z",
+  "updated": "2026-12-25T23:55:00Z",
   "results": {
     "1-1": {
       "s": [
@@ -949,18 +949,6 @@
   "nine": [],
   "news": [
     {
-      "d": "2026-12-11",
-      "t": "Max Hopp dreht Partie gegen Greg Ritchie: 3:2 trotz acht Ritchie-180ern",
-      "s": "Sporting Life",
-      "u": "https://www.sportinglife.com/darts/news/darts-results-luke-littler-cruises-to-victory-on-opening-night-at-the-pdc-world-darts-championship/235995"
-    },
-    {
-      "d": "2026-12-13",
-      "t": "Anderson und van Veen starten mit 3:0-Siegen in die WM",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-gary-anderson-and-gian-van-veen-make-returns-to-ally-pally-on-sunday-night"
-    },
-    {
       "d": "2026-12-14",
       "t": "Michael Smith wirft 106er Average gegen Klinge und trifft in Runde 2 auf Gary Anderson; Rob Cross und Muramatsu ebenfalls weiter",
       "s": "DartsNews",
@@ -1187,6 +1175,18 @@
       "t": "Order-of-Merit-Update nach zwei WM-Runden: Van Gerwen fällt um 12 Plätze auf Rang 18, Schindler, Nijman und Anderson klettern",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/pdc-order-of-merit-update-michael-van-gerwen-plunges-12-spots-nathan-aspinall-hangs-on-in-top-10-as-gary-anderson-gains"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Neun Spieler verlieren nach der WM ihre PDC-Tourkarte, darunter Robert Owen, Greg Ritchie und Ex-BDO-Weltmeister Christian Kist",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/nine-players-officially-lose-pdc-tour-cards-at-world-darts-championship-including-four-brits-and-former-world-champion"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Auslosungs-Analyse: Michael van Gerwen hat auf dem Papier den leichtesten Weg ins Finale (Joyce, dann Hopp oder Chisnall)",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/world-darts-championship-draw-analysed-why-van-gerwen-has-the-easiest-route-to-the-final-on-paper"
     }
   ],
   "top180": null
