@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:55:00Z",
+  "updated": "2026-12-26T17:42:09Z",
   "results": {
     "1-1": {
       "s": [
@@ -949,24 +949,6 @@
   "nine": [],
   "news": [
     {
-      "d": "2026-12-14",
-      "t": "Michael Smith wirft 106er Average gegen Klinge und trifft in Runde 2 auf Gary Anderson; Rob Cross und Muramatsu ebenfalls weiter",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/world-darts-championship-michael-smith-fires-in-106-average-to-set-up-gary-anderson-blockbuster-as-rob-cross-also-impresses"
-    },
-    {
-      "d": "2026-12-15",
-      "t": "Ryan Searle gewinnt Krimi gegen Tom Sykes: 3:2 nach Sudden Death im entscheidenden Satz",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/news/13624160/world-darts-championship-ryan-searle-beats-tom-sykes-in-first-round-classic-as-justin-hood-vows-to-hit-nine-darter"
-    },
-    {
-      "d": "2026-12-15",
-      "t": "Hood, Gurney und Soutar ziehen in Runde 2 ein; Gurney wirft drei 180er bei 88er Average",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-justin-hood-returns-to-ally-pally-as-touted-tom-sykes-also-in-action"
-    },
-    {
       "d": "2026-12-15",
       "t": "Sensation in Runde 1: Joe Hunt wirft Setzlistenfünften Jonny Clayton mit 3:2 raus",
       "s": "Wikipedia",
@@ -1187,7 +1169,35 @@
       "t": "Auslosungs-Analyse: Michael van Gerwen hat auf dem Papier den leichtesten Weg ins Finale (Joyce, dann Hopp oder Chisnall)",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/world-darts-championship-draw-analysed-why-van-gerwen-has-the-easiest-route-to-the-final-on-paper"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Neun der Top 16 sind bereits ausgeschieden – nur einer verlor gegen einen Gegner mit Average über 100",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/nine-of-the-worlds-top-16-are-out-of-the-world-darts-championship-only-one-was-beaten-by-a-100-plus-average"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "WM-Statistik nach Tag 13: Kevin Doets führt mit 17 180ern, insgesamt 703 180er und höchstes Finish 170",
+      "s": "SPORT1",
+      "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "19 Jahre WM-Statistik: Neun-Darter-Fluch und das 180er-Paradox",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/the-nine-darter-curse-and-the-180-paradox-19-years-of-world-darts-championship-statistics"
     }
   ],
-  "top180": null
+  "top180": {
+    "stand": "2026-12-23",
+    "quelle": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken",
+    "gesamt": 703,
+    "liste": [
+      {
+        "n": "Kevin Doets",
+        "v": 17
+      }
+    ]
+  }
 }
