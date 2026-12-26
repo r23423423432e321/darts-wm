@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:42:09Z",
+  "updated": "2026-12-26T23:42:51Z",
   "results": {
     "1-1": {
       "s": [
@@ -950,24 +950,6 @@
   "news": [
     {
       "d": "2026-12-15",
-      "t": "Sensation in Runde 1: Joe Hunt wirft Setzlistenfünften Jonny Clayton mit 3:2 raus",
-      "s": "Wikipedia",
-      "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-    },
-    {
-      "d": "2026-12-16",
-      "t": "Schock für Josh Rock: Adam Gawlas wirft den Gesetzten mit 3:1 aus der WM; Kevin Doets zieht weiter",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/news/13624526/world-darts-championship-josh-rock-suffers-shock-early-exit-to-adam-gawlas-at-alexandra-palace-after-kevin-doets-wins"
-    },
-    {
-      "d": "2026-12-16",
-      "t": "Rob Owen deklassiert David Cameron mit 104,01 Average; Perez schlägt Bialecki 3:1",
-      "s": "Flashscore",
-      "u": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-gawlas-knocks-rock-out-of-world-darts-championship-as-doets-stumbles-through/EPmGsRRP/"
-    },
-    {
-      "d": "2026-12-15",
       "t": "Teenager Archie Self (17) schlägt Cristo Reyes 3:1 und trifft in Runde 2 auf Joe Hunt",
       "s": "Sky Sports",
       "u": "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut"
@@ -1187,16 +1169,50 @@
       "t": "19 Jahre WM-Statistik: Neun-Darter-Fluch und das 180er-Paradox",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/the-nine-darter-curse-and-the-180-paradox-19-years-of-world-darts-championship-statistics"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Luke Littler nur Fünfter bei den Averages: Überraschungsnamen dominieren die WM-Statistik der ersten beiden Runden",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/luke-littler-only-fifth-for-averages-as-surprise-names-dominate-world-darts-championship-statistics"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Spielplan der 3. Runde steht: Gawlas–Wattimena eröffnet am 27.12., Littler–Williams am Abend, van Gerwen–Joyce am 29.12.",
+      "s": "SPORT1",
+      "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-spielplan-der-dritten-runde-mit-schindler-springer-hopp-steht-fest"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Watchability-Ranking der 16 Drittrunden-Partien: Beau Greaves vor Michael van Gerwen",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/watchability-rankings-beau-greaves-ahead-of-michael-van-gerwen-as-we-rank-all-16-third-round-ties"
     }
   ],
   "top180": {
     "stand": "2026-12-23",
-    "quelle": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken",
+    "quelle": "https://dartsnews.com/pdc/luke-littler-only-fifth-for-averages-as-surprise-names-dominate-world-darts-championship-statistics",
     "gesamt": 703,
     "liste": [
       {
         "n": "Kevin Doets",
         "v": 17
+      },
+      {
+        "n": "Raymond Smith",
+        "v": 15
+      },
+      {
+        "n": "Ross Smith",
+        "v": 15
+      },
+      {
+        "n": "Luke Littler",
+        "v": 14
+      },
+      {
+        "n": "Alan Soutar",
+        "v": 14
       }
     ]
   }
