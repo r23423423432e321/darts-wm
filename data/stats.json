@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:42:17Z",
+  "updated": "2026-12-27T23:43:08Z",
   "results": {
     "1-1": {
       "s": [
@@ -846,7 +846,7 @@
       ],
       "hc": [
         120,
-        null
+        87
       ]
     },
     "3-4": {
@@ -867,6 +867,40 @@
       "s": [
         2,
         4
+      ]
+    },
+    "3-8": {
+      "s": [
+        4,
+        2
+      ],
+      "hc": [
+        144,
+        null
+      ]
+    },
+    "3-3": {
+      "s": [
+        4,
+        2
+      ],
+      "t": [
+        10,
+        null
+      ],
+      "hc": [
+        108,
+        110
+      ]
+    },
+    "3-1": {
+      "s": [
+        4,
+        2
+      ],
+      "hc": [
+        85,
+        121
       ]
     }
   },
@@ -980,20 +1014,10 @@
     "2-31": "https://www.sport1.de/daten/darts-sport/pdc-darts-wm/live-ticker/sr:sport_event:77222354/ticker",
     "2-32": "https://www.sport1.de/daten/darts-sport/pdc-darts-wm/live-ticker/sr:sport_event:77222356/ticker"
   },
-  "nine": [],
+  "nine": [
+    "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
+  ],
   "news": [
-    {
-      "d": "2026-12-16",
-      "t": "Humphries schlägt Bates 3:0, van Barneveld besiegt Hayter 3:1 und Springer gewinnt gegen Bissell im Entscheidungssatz",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-enters-the-fray-as-raymond-van-barneveld-embarks-on-latest-ally-pally-campaign"
-    },
-    {
-      "d": "2026-12-17",
-      "t": "Bunting zieht mit 3:0 gegen Sakai in Runde 2 ein; Suljovic, Edhouse und van Duijvenbode ebenfalls weiter",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-bunting-and-van-duijvenbode-bid-to-avoid-becoming-the-latest-big-name-casualties"
-    },
     {
       "d": "2026-12-17",
       "t": "Schock in Runde 1: Raymond Smith wirft Gerwyn Price mit 3:2 raus",
@@ -1221,6 +1245,18 @@
       "t": "Start der 3. Runde: Dekker schockt Doets mit 4:1, Cross schlägt Rydz 4:0, Wattimena gewinnt 4:2 gegen Gawlas",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-and-kevin-doets-headline-as-third-round-action-begins"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Neun-Darter in der Great Hall: Martin Schindler wirft gegen Ratajski 180, 180, 141 und gewinnt den Satz",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/martin-schindler-hits-first-nine-dart-finish-in-great-hall-at-pdc-world-darts-championship-to-send-fans-into-pandemonium"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Greaves schlägt Drayton 4:2, Littler besiegt Williams 4:2, Schindler gewinnt gegen Ratajski 4:2",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-meets-badboy-scott-williams-also-beau-greaves-in-action-on-sunday-evening"
     }
   ],
   "top180": {
