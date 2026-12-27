@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:42:51Z",
+  "updated": "2026-12-27T17:42:17Z",
   "results": {
     "1-1": {
       "s": [
@@ -834,6 +834,40 @@
         null,
         8
       ]
+    },
+    "3-2": {
+      "s": [
+        4,
+        1
+      ],
+      "t": [
+        4,
+        10
+      ],
+      "hc": [
+        120,
+        null
+      ]
+    },
+    "3-4": {
+      "s": [
+        0,
+        4
+      ],
+      "t": [
+        7,
+        6
+      ],
+      "hc": [
+        164,
+        145
+      ]
+    },
+    "3-6": {
+      "s": [
+        2,
+        4
+      ]
     }
   },
   "order": {
@@ -948,12 +982,6 @@
   },
   "nine": [],
   "news": [
-    {
-      "d": "2026-12-15",
-      "t": "Teenager Archie Self (17) schlägt Cristo Reyes 3:1 und trifft in Runde 2 auf Joe Hunt",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut"
-    },
     {
       "d": "2026-12-16",
       "t": "Humphries schlägt Bates 3:0, van Barneveld besiegt Hayter 3:1 und Springer gewinnt gegen Bissell im Entscheidungssatz",
@@ -1187,6 +1215,12 @@
       "t": "Watchability-Ranking der 16 Drittrunden-Partien: Beau Greaves vor Michael van Gerwen",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/watchability-rankings-beau-greaves-ahead-of-michael-van-gerwen-as-we-rank-all-16-third-round-ties"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Start der 3. Runde: Dekker schockt Doets mit 4:1, Cross schlägt Rydz 4:0, Wattimena gewinnt 4:2 gegen Gawlas",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-and-kevin-doets-headline-as-third-round-action-begins"
     }
   ],
   "top180": {
