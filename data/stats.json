@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:42:58Z",
+  "updated": "2026-12-28T23:42:30Z",
   "results": {
     "1-1": {
       "s": [
@@ -875,7 +875,7 @@
         2
       ],
       "hc": [
-        164,
+        144,
         139
       ]
     },
@@ -901,6 +901,46 @@
       "hc": [
         85,
         161
+      ]
+    },
+    "3-7": {
+      "s": [
+        2,
+        4
+      ],
+      "hc": [
+        null,
+        160
+      ]
+    },
+    "3-10": {
+      "s": [
+        1,
+        4
+      ],
+      "hc": [
+        null,
+        167
+      ]
+    },
+    "3-11": {
+      "s": [
+        4,
+        1
+      ],
+      "t": [
+        9,
+        null
+      ]
+    },
+    "3-5": {
+      "s": [
+        4,
+        0
+      ],
+      "t": [
+        6,
+        null
       ]
     }
   },
@@ -1023,24 +1063,6 @@
     "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
   ],
   "news": [
-    {
-      "d": "2026-12-17",
-      "t": "Schock in Runde 1: Raymond Smith wirft Gerwyn Price mit 3:2 raus",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/news/13624996/world-darts-championship-gerwyn-price-stunned-by-raymond-smith-in-first-round-as-stephen-bunting-defeats-motomu-sakai"
-    },
-    {
-      "d": "2026-12-17",
-      "t": "Brooks dreht Partie gegen Krohne (3:2); Evans und Wattimena gewinnen jeweils 3:0",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/world-darts-championship-gerwyn-price-frozen-out-as-raymond-smith-sends-shockwaves-through-ally-pally-on-dramatic-thursday-night"
-    },
-    {
-      "d": "2026-12-18",
-      "t": "Henry Coates wirft Peter Wright bei seinem Ally-Pally-Debüt mit 3:1 raus",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-peter-wright-fighting-for-his-future-as-henry-coates-eyes-major-upset"
-    },
     {
       "d": "2026-12-18",
       "t": "Runde 2 ab Sonntag: Littler trifft abends auf Sevada, Greaves auf Clemens",
@@ -1262,6 +1284,24 @@
       "t": "Greaves schlägt Drayton 4:2, Littler besiegt Williams 4:2, Schindler gewinnt gegen Ratajski 4:2",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-meets-badboy-scott-williams-also-beau-greaves-in-action-on-sunday-evening"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Schock für Gian van Veen: Daryl Gurney dreht die Partie und gewinnt 4:3; Humphries und Ross Smith ziehen ins Achtelfinale ein",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Gilding beendet das Debüt des 17-jährigen Archie Self (4:2), Anderson fertigt Hood mit 4:1 ab",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13628042/world-darts-championship-archie-self-sees-debut-ended-by-andrew-gilding-as-gary-anderson-eases-into-last-16-at-alexandra-palace"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Montagabend: Humphries schlägt Edhouse 4:0 mit sechs 180ern, Ross Smith gewinnt 4:1 gegen Zonneveld, Gurney besiegt van Veen",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-gian-van-veen-and-ross-smith-lead-stacked-monday-night"
     }
   ],
   "top180": {
