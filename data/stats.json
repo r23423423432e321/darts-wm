@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:42:30Z",
+  "updated": "2026-12-29T17:43:41Z",
   "results": {
     "1-1": {
       "s": [
@@ -875,7 +875,7 @@
         2
       ],
       "hc": [
-        144,
+        164,
         139
       ]
     },
@@ -941,6 +941,44 @@
       "t": [
         6,
         null
+      ]
+    },
+    "3-12": {
+      "s": [
+        4,
+        1
+      ],
+      "t": [
+        8,
+        5
+      ],
+      "hc": [
+        131,
+        null
+      ]
+    },
+    "3-14": {
+      "s": [
+        4,
+        2
+      ],
+      "hc": [
+        null,
+        130
+      ]
+    },
+    "3-16": {
+      "s": [
+        2,
+        4
+      ],
+      "t": [
+        6,
+        6
+      ],
+      "hc": [
+        112,
+        86
       ]
     }
   },
@@ -1022,6 +1060,11 @@
       "3-15",
       "4-2",
       "4-1"
+    ],
+    "2026-12-30T12:30:00Z": [
+      "4-7",
+      "4-4",
+      "4-5"
     ]
   },
   "times": {},
@@ -1063,24 +1106,6 @@
     "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
   ],
   "news": [
-    {
-      "d": "2026-12-18",
-      "t": "Runde 2 ab Sonntag: Littler trifft abends auf Sevada, Greaves auf Clemens",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
-    },
-    {
-      "d": "2026-12-18",
-      "t": "Van Gerwen siegt 3:0 gegen Marques, Keane Barry wirft Fallon Sherrock 3:1 raus, Cam Crabtree schlägt Mansell 3:0",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-van-gerwen-begins-title-bid-as-sherrock-hunts-another-famous-victory"
-    },
-    {
-      "d": "2026-12-19",
-      "t": "Debütant Ryuta Arihara wirft Brendan Dolan im Sudden-Death-Leg raus und trifft in Runde 2 auf Niko Springer",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/its-not-over-yet-of-course-i-want-more-japanese-debutant-far-from-finished-after-incredible-world-championship-victory"
-    },
     {
       "d": "2026-12-19",
       "t": "Noppert übersteht Fünf-Satz-Krimi gegen Brayden Hall, Chisnall schlägt Lisa Ashton 3:0, Ratajski gewinnt 3:0 gegen Jim Long",
@@ -1302,6 +1327,24 @@
       "t": "Montagabend: Humphries schlägt Edhouse 4:0 mit sechs 180ern, Ross Smith gewinnt 4:1 gegen Zonneveld, Gurney besiegt van Veen",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-humphries-gian-van-veen-and-ross-smith-lead-stacked-monday-night"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Bunting schlägt van Barneveld 4:1 und steht im Achtelfinale, Chisnall gewinnt 4:2 gegen Hopp, Crabtree 4:2 gegen Leung",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Webster zu Van Veens Aus: Gegen Gurney „einfach nicht abgeliefert“ nach 3:1-Führung",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13628096/world-darts-championship-mark-webster-says-gian-van-veen-just-didnt-perform-in-surprise-defeat-to-daryl-gurney"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Dienstagabend: Van Gerwen gegen Joyce, danach Greaves gegen Cross und Littler gegen Dekker im Achtelfinale",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/2027-world-darts-championship-preview-michael-van-gerwen-beau-greaves-and-luke-littler-headline-stacked-session"
     }
   ],
   "top180": {
