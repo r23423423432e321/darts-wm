@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:43:41Z",
+  "updated": "2026-12-29T23:42:35Z",
   "results": {
     "1-1": {
       "s": [
@@ -980,6 +980,16 @@
         112,
         86
       ]
+    },
+    "4-1": {
+      "s": [
+        4,
+        1
+      ],
+      "t": [
+        9,
+        null
+      ]
     }
   },
   "order": {
@@ -1106,24 +1116,6 @@
     "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
   ],
   "news": [
-    {
-      "d": "2026-12-19",
-      "t": "Noppert übersteht Fünf-Satz-Krimi gegen Brayden Hall, Chisnall schlägt Lisa Ashton 3:0, Ratajski gewinnt 3:0 gegen Jim Long",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-dave-chisnall-v-lisa-ashton-headlines-saturday-afternoon"
-    },
-    {
-      "d": "2026-12-18",
-      "t": "Ryan Joyce dreht 0:2-Rückstand gegen Leon Weber und gewinnt mit einem 147er-Finish 3:2",
-      "s": "Wikipedia",
-      "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-    },
-    {
-      "d": "2026-12-19",
-      "t": "Woodhouse schlägt Ben Robb und beendet die 1. Runde im Alexandra Palace",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-saturday-evening-19-december-2026"
-    },
     {
       "d": "2026-12-20",
       "t": "Runde 2 startet: Scott Williams schlägt Joe Cullen 3:0, Jack Drayton gewinnt 3:2 gegen Jeffrey de Graaf (99,12 Average)",
@@ -1345,6 +1337,24 @@
       "t": "Dienstagabend: Van Gerwen gegen Joyce, danach Greaves gegen Cross und Littler gegen Dekker im Achtelfinale",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/2027-world-darts-championship-preview-michael-van-gerwen-beau-greaves-and-luke-littler-headline-stacked-session"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Rob Cross beendet Beau Greaves' historischen Lauf mit 4:2 und trifft im Viertelfinale auf Luke Littler",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Ryan Joyce wirft Michael van Gerwen mit 4:2 aus dem Turnier, nachdem Van Gerwen von 0:3 auf 2:3 herankam",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-terrific-tuesday-with-michael-van-gerwen-beau-greaves-and-luke-littler-all-in-action"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Stephen Bunting schlägt Raymond van Barneveld 4:1, Chisnall gewinnt gegen Hopp, Crabtree gegen Leung",
+      "s": "DartsNews",
+      "u": "https://dartsnews.com/pdc/live-world-darts-championship-stephen-bunting-looks-to-avoid-upset-result-against-five-time-world-champion-van-barneveld"
     }
   ],
   "top180": {
