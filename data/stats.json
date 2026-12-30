@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:42:35Z",
+  "updated": "2026-12-30T17:43:31Z",
   "results": {
     "1-1": {
       "s": [
@@ -990,6 +990,58 @@
         9,
         null
       ]
+    },
+    "4-2": {
+      "s": [
+        2,
+        4
+      ],
+      "hc": [
+        null,
+        170
+      ]
+    },
+    "4-4": {
+      "s": [
+        4,
+        3
+      ],
+      "t": [
+        6,
+        7
+      ],
+      "hc": [
+        160,
+        137
+      ]
+    },
+    "4-5": {
+      "s": [
+        0,
+        4
+      ],
+      "t": [
+        2,
+        8
+      ],
+      "hc": [
+        170,
+        80
+      ]
+    },
+    "4-7": {
+      "s": [
+        4,
+        3
+      ],
+      "t": [
+        4,
+        null
+      ],
+      "hc": [
+        111,
+        null
+      ]
     }
   },
   "order": {
@@ -1075,6 +1127,11 @@
       "4-7",
       "4-4",
       "4-5"
+    ],
+    "2026-12-30T19:00:00Z": [
+      "4-6",
+      "4-3",
+      "4-8"
     ]
   },
   "times": {},
@@ -1116,24 +1173,6 @@
     "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
   ],
   "news": [
-    {
-      "d": "2026-12-20",
-      "t": "Runde 2 startet: Scott Williams schlägt Joe Cullen 3:0, Jack Drayton gewinnt 3:2 gegen Jeffrey de Graaf (99,12 Average)",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-joe-cullen-v-showman-scott-williams-headlines-start-to-second-round"
-    },
-    {
-      "d": "2026-12-20",
-      "t": "Cor Dekker und Andrew Gilding ziehen in Runde 3 ein: 3:1 gegen Ian White bzw. Haruki Muramatsu",
-      "s": "Wikipedia",
-      "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-    },
-    {
-      "d": "2026-12-20",
-      "t": "161er-Checkouts bei Dekker und Muramatsu in Runde 2",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/news"
-    },
     {
       "d": "2026-12-19",
       "t": "Nathan Aspinall gewinnt 3:1 gegen Jimmy van Schie (104,56 Average); Nitin Kumar schlägt Mike De Decker 3:2",
@@ -1355,32 +1394,34 @@
       "t": "Stephen Bunting schlägt Raymond van Barneveld 4:1, Chisnall gewinnt gegen Hopp, Crabtree gegen Leung",
       "s": "DartsNews",
       "u": "https://dartsnews.com/pdc/live-world-darts-championship-stephen-bunting-looks-to-avoid-upset-result-against-five-time-world-champion-van-barneveld"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Achtelfinale: Anderson fegt Gurney 4:0 weg, Gilding gewinnt 4:3 gegen Schindler und Soutar 4:3 gegen Crabtree",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13628595/world-darts-championship-gary-anderson-sweeps-to-victory-against-daryl-gurney-as-andrew-gilding-and-alan-soutar-win-thrillers"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "180er-Zwischenstand nach Tag 16: 942 Maximums insgesamt, Luke Littler führt mit 37",
+      "s": "SPORT1",
+      "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Abendsession am 30.12.: Ross Smith gegen Bunting, Humphries gegen Wattimena, Joyce gegen Chisnall",
+      "s": "Sporting Life",
+      "u": "https://www.sportinglife.com/darts/news/pdc-world-darts-championship-2027-predictions-betting-tips-acca-order-of-play-and-tv-time-for-wednesday-december-30/236321"
     }
   ],
   "top180": {
-    "stand": "2026-12-23",
-    "quelle": "https://dartsnews.com/pdc/luke-littler-only-fifth-for-averages-as-surprise-names-dominate-world-darts-championship-statistics",
-    "gesamt": 703,
+    "stand": "2026-12-29",
+    "quelle": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken",
+    "gesamt": 942,
     "liste": [
       {
-        "n": "Kevin Doets",
-        "v": 17
-      },
-      {
-        "n": "Raymond Smith",
-        "v": 15
-      },
-      {
-        "n": "Ross Smith",
-        "v": 15
-      },
-      {
         "n": "Luke Littler",
-        "v": 14
-      },
-      {
-        "n": "Alan Soutar",
-        "v": 14
+        "v": 37
       }
     ]
   }
