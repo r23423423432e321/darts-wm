@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:41:49Z",
+  "updated": "2026-12-31T17:42:38Z",
   "results": {
     "1-1": {
       "s": [
@@ -1042,6 +1042,26 @@
         111,
         null
       ]
+    },
+    "4-3": {
+      "s": [
+        4,
+        1
+      ],
+      "hc": [
+        167,
+        167
+      ]
+    },
+    "4-6": {
+      "s": [
+        4,
+        2
+      ],
+      "hc": [
+        170,
+        null
+      ]
     }
   },
   "order": {
@@ -1132,6 +1152,14 @@
       "4-6",
       "4-3",
       "4-8"
+    ],
+    "2027-01-01T12:30:00Z": [
+      "5-4",
+      "5-3"
+    ],
+    "2027-01-01T19:00:00Z": [
+      "5-2",
+      "5-1"
     ]
   },
   "times": {},
@@ -1173,18 +1201,6 @@
     "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
   ],
   "news": [
-    {
-      "d": "2026-12-20",
-      "t": "Greaves dreht 0:2-Rückstand gegen Clemens und gewinnt 3:2 mit neun Legs in Folge (Average 97,88, sechs 180er)",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-and-beau-greaves-headline-blockbuster-second-round-session-on-sunday"
-    },
-    {
-      "d": "2026-12-20",
-      "t": "Littler schlägt Sevada 3:0 (Average 96,09, acht 180er); ein Neun-Darter gelingt ihm nicht",
-      "s": "Flashscore",
-      "u": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-good-darts-player-littler-eases-through-as-greaves-steals-show-at-ally-pally/biScjcx9/"
-    },
     {
       "d": "2026-12-20",
       "t": "Kevin Doets wirft 13 180er beim 3:1 gegen Connor Scutt – Rekord für eine Partie der 2. Runde; ein Neun-Darter scheitert an Doppel 12",
@@ -1412,12 +1428,24 @@
       "t": "Viertelfinale am 1.1. steht (Reihenfolge noch offen): Littler–Cross, Humphries–Gilding, Anderson–Smith, Soutar–Joyce/Chisnall",
       "s": "Sky Sports",
       "u": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Joyce wirft Chisnall nach 3:0-Führung mit 4:3 im Tiebreak raus; Humphries schlägt Wattimena 4:1, Smith erreicht erstmals ein WM-Viertelfinale",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "180er-Zwischenstand nach Tag 17: 1020 Maximums insgesamt, Luke Littler führt weiter mit 37",
+      "s": "SPORT1",
+      "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken"
     }
   ],
   "top180": {
-    "stand": "2026-12-29",
+    "stand": "2026-12-30",
     "quelle": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken",
-    "gesamt": 942,
+    "gesamt": 1020,
     "liste": [
       {
         "n": "Luke Littler",
