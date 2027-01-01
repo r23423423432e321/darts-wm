@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:42:38Z",
+  "updated": "2027-01-01T17:42:47Z",
   "results": {
     "1-1": {
       "s": [
@@ -1062,6 +1062,42 @@
         170,
         null
       ]
+    },
+    "5-3": {
+      "s": [
+        2,
+        5
+      ],
+      "avg": [
+        99.71,
+        102.47
+      ],
+      "t": [
+        14,
+        10
+      ],
+      "hc": [
+        null,
+        152
+      ]
+    },
+    "5-4": {
+      "s": [
+        1,
+        5
+      ],
+      "avg": [
+        91.67,
+        95.55
+      ],
+      "t": [
+        2,
+        8
+      ],
+      "hc": [
+        96,
+        116
+      ]
     }
   },
   "order": {
@@ -1201,12 +1237,6 @@
     "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
   ],
   "news": [
-    {
-      "d": "2026-12-20",
-      "t": "Kevin Doets wirft 13 180er beim 3:1 gegen Connor Scutt – Rekord für eine Partie der 2. Runde; ein Neun-Darter scheitert an Doppel 12",
-      "s": "Flashscore",
-      "u": "https://www.flashscore.co.uk/news/pdc-world-darts-championship-live-day-10-scores-highlights-updates/ELo1hKcl/"
-    },
     {
       "d": "2026-12-21",
       "t": "Gawlas schlägt Manby 3:1 und schreibt tschechische Darts-Geschichte; Cross gewinnt 3:0 gegen Pietreczko, Ratajski 3:1 gegen Perez",
@@ -1440,6 +1470,12 @@
       "t": "180er-Zwischenstand nach Tag 17: 1020 Maximums insgesamt, Luke Littler führt weiter mit 37",
       "s": "SPORT1",
       "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Ross Smith schlägt Gary Anderson im Viertelfinale 5:2 (Average 102,47, Schluss-Checkout 152); Ryan Joyce gewinnt 5:1 gegen Alan Soutar – Halbfinale Smith gegen Joyce",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals"
     }
   ],
   "top180": {
