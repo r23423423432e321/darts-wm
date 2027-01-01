@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:42:47Z",
+  "updated": "2027-01-01T23:42:40Z",
   "results": {
     "1-1": {
       "s": [
@@ -1098,6 +1098,20 @@
         96,
         116
       ]
+    },
+    "5-2": {
+      "s": [
+        5,
+        1
+      ],
+      "t": [
+        17,
+        9
+      ],
+      "hc": [
+        170,
+        null
+      ]
     }
   },
   "order": {
@@ -1196,6 +1210,10 @@
     "2027-01-01T19:00:00Z": [
       "5-2",
       "5-1"
+    ],
+    "2027-01-02T19:30:00Z": [
+      "6-2",
+      "6-1"
     ]
   },
   "times": {},
@@ -1237,24 +1255,6 @@
     "Martin Schindler gegen Krzysztof Ratajski, 3. Runde (27.12.)"
   ],
   "news": [
-    {
-      "d": "2026-12-21",
-      "t": "Gawlas schlägt Manby 3:1 und schreibt tschechische Darts-Geschichte; Cross gewinnt 3:0 gegen Pietreczko, Ratajski 3:1 gegen Perez",
-      "s": "DartsNews",
-      "u": "https://dartsnews.com/pdc/live-world-darts-championship-rob-cross-returns-against-ricardo-pietreczko-as-charlie-manby-aims-to-continue-ally-pally-success"
-    },
-    {
-      "d": "2026-12-21",
-      "t": "Archie Self (17) schlägt Joe Hunt 3:2 im Entscheidungssatz; Callan Rydz wirft Setzlistenspieler Nathan Aspinall mit 3:1 raus",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated"
-    },
-    {
-      "d": "2026-12-22",
-      "t": "Justin Hood wirft Danny Noppert erneut raus (3:1) – mit 167er-Checkout über das Bullseye",
-      "s": "Sky Sports",
-      "u": "https://www.skysports.com/darts/video/13626851/justin-hood-lands-spectacular-167-checkout-on-the-bullseye-in-clash-with-danny-noppert"
-    },
     {
       "d": "2026-12-22",
       "t": "Daryl Gurney dreht 0:2-Rückstand gegen Mensur Suljovic und gewinnt 3:2",
@@ -1476,16 +1476,34 @@
       "t": "Ross Smith schlägt Gary Anderson im Viertelfinale 5:2 (Average 102,47, Schluss-Checkout 152); Ryan Joyce gewinnt 5:1 gegen Alan Soutar – Halbfinale Smith gegen Joyce",
       "s": "Sky Sports",
       "u": "https://www.skysports.com/darts/news/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Luke Humphries schlägt Andrew Gilding im Viertelfinale 5:1 und trifft im Halbfinale auf Luke Littler",
+      "s": "SPORT1",
+      "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2027/01/humphries-besiegt-schindler-bezwinger-und-wartet-auf-littler"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Luke Littler gewinnt 5:3 gegen Rob Cross und steht im Halbfinale – Gigantenduell gegen Humphries perfekt",
+      "s": "SPORT1",
+      "u": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2027/01/darts-wm-luke-littler-stuermt-ins-halbfinale-gigantenduell-perfekt"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Halbfinals am Samstag (2.1.): Smith gegen Joyce, danach Littler gegen Humphries; Finale am Sonntag (3.1.)",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
     }
   ],
   "top180": {
-    "stand": "2026-12-30",
+    "stand": "2027-01-01",
     "quelle": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-bester-average-meiste-180er-und-weitere-statistiken",
-    "gesamt": 1020,
+    "gesamt": 1108,
     "liste": [
       {
         "n": "Luke Littler",
-        "v": 37
+        "v": 50
       }
     ]
   }
